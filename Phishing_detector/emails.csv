@@ -1,0 +1,3617 @@
+subject,body,sender,url_count,label
+Your payment failed - update information immediately,"Dear PayPal Customer,
+
+Immediate action required. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://secure-paypal.info/account/verify
+
+Sincerely,
+PayPal Security Team",security@login-paypal.ru,1,phishing
+Invoice for your recent purchase,"Hi David, your flight itinerary is confirmed for Wednesday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.amazon.com/billing",no-reply@amazon.com,1,legit
+Your order has shipped,"Hi Sarah, your flight itinerary is confirmed for Friday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.chase.com/account",no-reply@chase.com,1,legit
+Reminder: dentist appointment tomorrow,"Hi team, sharing notes from today's stand-up. We're on track for the Friday release. Let me know if I missed anything.",no-reply@wellsfargo.com,0,legit
+Unauthorized transaction detected on your card,"Dear Chase Bank Customer,
+
+Your password has expired and must be reset now. Please click the link below to verify your identity.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://tinyurl.com/1c795rl
+
+Sincerely,
+Chase Bank Security Team",security@login-chasebank.ru,1,phishing
+Final Notice: Account closure in 24 hours,"Dear Apple Customer,
+
+Your account will be permanently closed within 24 hours. Please log in immediately to confirm your account details.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://tinyurl.com/6parsg7
+
+Sincerely,
+Apple Security Team",security@secure-apple.info,1,phishing
+Your payment failed - update information immediately,"Dear Dropbox Customer,
+
+We could not verify your billing information. Please verify your social security number to continue.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://dropbox.account-verify.net/account/verify
+
+Sincerely,
+Dropbox Security Team",security@dropbox.tk,1,phishing
+Project update: Q3 roadmap,"Hi Priya, this is a friendly reminder about your appointment on Thursday at 10:30 AM. Reply to this email if you need to reschedule.",no-reply@bankofamerica.com,0,legit
+Team lunch this Friday,"Hi team, sharing notes from today's stand-up. We're on track for the Monday release. Let me know if I missed anything.",no-reply@dhl.com,0,legit
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@fedex.com,0,legit
+Team lunch this Friday,"Hi Nina, your flight itinerary is confirmed for Wednesday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.bankofamerica.com/account",no-reply@bankofamerica.com,1,legit
+Final Notice: Account closure in 24 hours,"Dear PayPal Customer,
+
+Suspicious login attempt detected from a new device. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://t.co/bbrnu8c
+
+Sincerely,
+PayPal Security Team",security@paypal.account-verify.net,1,phishing
+Final Notice: Account closure in 24 hours,"Dear LinkedIn Customer,
+
+Your payment could not be processed. Please verify your social security number to continue.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://t.co/krcpprc
+
+Sincerely,
+LinkedIn Security Team",security@linkedin.tk,1,phishing
+Action Required: Verify your account now,"Dear FedEx Customer,
+
+Unusual activity detected on your account. Please click the link below to verify your identity.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://t.co/0wfoy4d
+
+Sincerely,
+FedEx Security Team",security@fedex.account-verify.net,1,phishing
+You have won a prize - claim now,"Dear IRS Customer,
+
+Suspicious login attempt detected from a new device. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://tinyurl.com/2y9v86w
+
+Sincerely,
+IRS Security Team",security@secure-irs.info,1,phishing
+You have won a prize - claim now,"Dear Amazon Customer,
+
+Your password has expired and must be reset now. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://amazonverification.com/account/verify
+
+Sincerely,
+Amazon Security Team",security@amazon.account-verify.net,1,phishing
+Your subscription receipt,"Hi Michael, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.amazon.com/support",no-reply@amazon.com,1,legit
+Newsletter: this month's highlights,"Hi team, sharing notes from today's stand-up. We're on track for the Wednesday release. Let me know if I missed anything.",no-reply@irs.gov,0,legit
+Your order has shipped,"Hello Aisha, your order #991401 has shipped and is expected to arrive by Thursday. You can track it using the link in your account dashboard.
+
+View details: https://www.microsoft.com/dashboard",no-reply@microsoft.com,1,legit
+Team lunch this Friday,"Hi Aisha, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.microsoft.com/support",no-reply@microsoft.com,1,legit
+Your payment failed - update information immediately,"Dear IRS Customer,
+
+Immediate action required. Please verify your social security number to continue.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://cutt.ly/n9xuy41
+
+Sincerely,
+IRS Security Team",security@irs.security-alert.xyz,1,phishing
+Team lunch this Friday,"Hi Aisha, just wanted to confirm our meeting is still on for Friday at 10:30 AM. Let me know if that still works for you.
+
+View details: https://www.google.com/support",no-reply@google.com,1,legit
+Unauthorized transaction detected on your card,"Dear Bank of America Customer,
+
+Your account will be permanently closed within 24 hours. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://62.80.248.208/login/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica.security-alert.xyz,1,phishing
+Confirm your identity to avoid service interruption,"Dear Amazon Customer,
+
+Immediate action required. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://112.60.215.20/login/verify
+
+Sincerely,
+Amazon Security Team",security@amazon.security-alert.xyz,1,phishing
+Invoice for your recent purchase,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.microsoft.com/billing",no-reply@microsoft.com,1,legit
+Meeting notes from today,"Hello Fatima, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@fedex.com,0,legit
+Newsletter: this month's highlights,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@wellsfargo.com,0,legit
+URGENT: Your account has been suspended,"Dear PayPal Customer,
+
+Unusual activity detected on your account. Please confirm your password to restore access.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://t.co/lx6dut0
+
+Sincerely,
+PayPal Security Team",security@login-paypal.ru,1,phishing
+URGENT: Your account has been suspended,"Dear Wells Fargo Customer,
+
+We could not verify your billing information. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://tinyurl.com/40982n2
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo.account-verify.net,1,phishing
+Your order has shipped,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.google.com/orders",no-reply@google.com,1,legit
+Team lunch this Friday,"Hi Carlos, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@facebook.com,0,legit
+Action Required: Verify your account now,"Dear Wells Fargo Customer,
+
+Unusual activity detected on your account. Please verify your social security number to continue.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://176.88.237.117/login/verify
+
+Sincerely,
+Wells Fargo Security Team",security@login-wellsfargo.ru,1,phishing
+You have won a prize - claim now,"Dear Google Customer,
+
+Suspicious login attempt detected from a new device. Please click the link below to verify your identity.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://232.173.13.28/login/verify
+
+Sincerely,
+Google Security Team",security@google.account-verify.net,1,phishing
+Meeting notes from today,"Hi John, your flight itinerary is confirmed for Wednesday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.fedex.com/dashboard",no-reply@fedex.com,1,legit
+You have won a prize - claim now,"Dear Facebook Customer,
+
+Suspicious login attempt detected from a new device. Please confirm your password to restore access.
+
+
+
+Click here to resolve this issue: http://facebook.account-verify.net/account/verify
+
+Sincerely,
+Facebook Security Team",security@facebook.security-alert.xyz,1,phishing
+Unauthorized transaction detected on your card,"Dear Apple Customer,
+
+Suspicious login attempt detected from a new device. Please verify your social security number to continue.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://cutt.ly/n7h9g1a
+
+Sincerely,
+Apple Security Team",security@apple.tk,1,phishing
+Your payment failed - update information immediately,"Dear Dropbox Customer,
+
+Immediate action required. Please log in immediately to confirm your account details.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://60.137.99.49/login/verify
+
+Sincerely,
+Dropbox Security Team",security@secure-dropbox.info,1,phishing
+Your order has shipped,"Hi Fatima, just wanted to confirm our meeting is still on for Tuesday at 10:30 AM. Let me know if that still works for you.
+
+View details: https://www.google.com/dashboard",no-reply@google.com,1,legit
+Confirm your identity to avoid service interruption,"Dear Chase Bank Customer,
+
+Immediate action required. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://chasebank.account-verify.net/account/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank-support.co,1,phishing
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.wellsfargo.com/support",no-reply@wellsfargo.com,1,legit
+Reminder: dentist appointment tomorrow,"Hello Sarah, your order #583646 has shipped and is expected to arrive by Wednesday. You can track it using the link in your account dashboard.",no-reply@paypal.com,0,legit
+Your payment failed - update information immediately,"Dear Amazon Customer,
+
+Your password has expired and must be reset now. Please click the link below to verify your identity.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://login-amazon.ru/account/verify
+
+Sincerely,
+Amazon Security Team",security@amazon.tk,1,phishing
+Invoice for your recent purchase,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.linkedin.com/orders",no-reply@linkedin.com,1,legit
+Final Notice: Account closure in 24 hours,"Dear Amazon Customer,
+
+Immediate action required. Please click the link below to verify your identity.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://159.238.38.223/login/verify
+
+Sincerely,
+Amazon Security Team",security@amazon.security-alert.xyz,1,phishing
+Final Notice: Account closure in 24 hours,"Dear Google Customer,
+
+Your account will be permanently closed within 24 hours. Please confirm your password to restore access.
+
+
+
+Click here to resolve this issue: http://secure-google.info/account/verify
+
+Sincerely,
+Google Security Team",security@google-support.co,1,phishing
+Your monthly statement is ready,"Hi Fatima, this is a friendly reminder about your appointment on Wednesday at 2:00 PM. Reply to this email if you need to reschedule.
+
+View details: https://www.amazon.com/support",no-reply@amazon.com,1,legit
+Action Required: Verify your account now,"Dear Bank of America Customer,
+
+Immediate action required. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://101.38.34.87/login/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica-secure-login.com,1,phishing
+Newsletter: this month's highlights,"Hi David, just wanted to confirm our meeting is still on for Friday at 2:00 PM. Let me know if that still works for you.
+
+View details: https://www.wellsfargo.com/billing",no-reply@wellsfargo.com,1,legit
+Final Notice: Account closure in 24 hours,"Dear FedEx Customer,
+
+Unusual activity detected on your account. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://30.222.201.193/login/verify
+
+Sincerely,
+FedEx Security Team",security@fedex-secure-login.com,1,phishing
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.microsoft.com/support",no-reply@microsoft.com,1,legit
+Your subscription receipt,"Hi Carlos, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.microsoft.com/support",no-reply@microsoft.com,1,legit
+Action Required: Verify your account now,"Dear Apple Customer,
+
+Unusual activity detected on your account. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://apple.account-verify.net/account/verify
+
+Sincerely,
+Apple Security Team",security@apple.account-verify.net,1,phishing
+Invoice for your recent purchase,"Hi Michael, just wanted to confirm our meeting is still on for Friday at 2:00 PM. Let me know if that still works for you.",no-reply@netflix.com,0,legit
+URGENT: Your account has been suspended,"Dear PayPal Customer,
+
+We could not verify your billing information. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://251.251.129.71/login/verify
+
+Sincerely,
+PayPal Security Team",security@login-paypal.ru,1,phishing
+Project update: Q3 roadmap,"Hi Priya, this is a friendly reminder about your appointment on Thursday at 9:00 AM. Reply to this email if you need to reschedule.",no-reply@google.com,0,legit
+Security Alert: Unusual sign-in activity,"Dear Netflix Customer,
+
+We could not verify your billing information. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://tinyurl.com/stlpq2w
+
+Sincerely,
+Netflix Security Team",security@login-netflix.ru,1,phishing
+Project update: Q3 roadmap,"Hello Priya, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@bankofamerica.com,0,legit
+Security Alert: Unusual sign-in activity,"Dear Chase Bank Customer,
+
+Suspicious login attempt detected from a new device. Please enter your login credentials to unlock your account.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://chasebank.security-alert.xyz/account/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank.account-verify.net,1,phishing
+Your subscription receipt,"Hi Priya, this is a friendly reminder about your appointment on Tuesday at 10:30 AM. Reply to this email if you need to reschedule.
+
+View details: https://www.wellsfargo.com/orders",no-reply@wellsfargo.com,1,legit
+URGENT: Your account has been suspended,"Dear Chase Bank Customer,
+
+Your account will be permanently closed within 24 hours. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://chasebank.tk/account/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank-secure-login.com,1,phishing
+Final Notice: Account closure in 24 hours,"Dear Google Customer,
+
+Unusual activity detected on your account. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://79.153.192.212/login/verify
+
+Sincerely,
+Google Security Team",security@google.account-verify.net,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Amazon Customer,
+
+Your account has been suspended. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://login-amazon.ru/account/verify
+
+Sincerely,
+Amazon Security Team",security@amazon.security-alert.xyz,1,phishing
+Action Required: Verify your account now,"Dear Chase Bank Customer,
+
+Your payment could not be processed. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://107.12.238.163/login/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank.tk,1,phishing
+Your order has shipped,"Hello Nina, your order #284430 has shipped and is expected to arrive by Thursday. You can track it using the link in your account dashboard.",no-reply@fedex.com,0,legit
+Your subscription receipt,"Hi Elena, this is a friendly reminder about your appointment on Thursday at 2:00 PM. Reply to this email if you need to reschedule.
+
+View details: https://www.facebook.com/orders",no-reply@facebook.com,1,legit
+Security Alert: Unusual sign-in activity,"Dear Chase Bank Customer,
+
+Suspicious login attempt detected from a new device. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://t.co/4d145bm
+
+Sincerely,
+Chase Bank Security Team",security@secure-chasebank.info,1,phishing
+Your payment failed - update information immediately,"Dear Facebook Customer,
+
+Immediate action required. Please click the link below to verify your identity.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://9.52.28.125/login/verify
+
+Sincerely,
+Facebook Security Team",security@facebook-secure-login.com,1,phishing
+Your payment failed - update information immediately,"Dear IRS Customer,
+
+Your account will be permanently closed within 24 hours. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://irs.security-alert.xyz/account/verify
+
+Sincerely,
+IRS Security Team",security@irs-support.co,1,phishing
+You have won a prize - claim now,"Dear Wells Fargo Customer,
+
+Your password has expired and must be reset now. Please update your payment information to avoid suspension.
+
+
+
+Click here to resolve this issue: http://login-wellsfargo.ru/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo.account-verify.net,1,phishing
+Your monthly statement is ready,"Hello Sarah, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@microsoft.com,0,legit
+Action Required: Verify your account now,"Dear Wells Fargo Customer,
+
+We could not verify your billing information. Please update your payment information to avoid suspension.
+
+
+
+Click here to resolve this issue: http://93.178.61.16/login/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargoverification.com,1,phishing
+Security Alert: Unusual sign-in activity,"Dear DHL Customer,
+
+Your account has been suspended. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://235.158.52.207/login/verify
+
+Sincerely,
+DHL Security Team",security@secure-dhl.info,1,phishing
+Your flight itinerary,"Hello Fatima, your order #367095 has shipped and is expected to arrive by Thursday. You can track it using the link in your account dashboard.
+
+View details: https://www.irs.gov/support",no-reply@irs.gov,1,legit
+Security Alert: Unusual sign-in activity,"Dear Bank of America Customer,
+
+We could not verify your billing information. Please enter your login credentials to unlock your account.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://secure-bankofamerica.info/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica-secure-login.com,1,phishing
+Confirm your identity to avoid service interruption,"Dear LinkedIn Customer,
+
+Suspicious login attempt detected from a new device. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://tinyurl.com/zmf8mdd
+
+Sincerely,
+LinkedIn Security Team",security@linkedin-secure-login.com,1,phishing
+Action Required: Verify your account now,"Dear Amazon Customer,
+
+Your account will be permanently closed within 24 hours. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://amazon.security-alert.xyz/account/verify
+
+Sincerely,
+Amazon Security Team",security@secure-amazon.info,1,phishing
+Newsletter: this month's highlights,"Hello Nina, your order #119116 has shipped and is expected to arrive by Thursday. You can track it using the link in your account dashboard.
+
+View details: https://www.fedex.com/orders",no-reply@fedex.com,1,legit
+URGENT: Your account has been suspended,"Dear Google Customer,
+
+Suspicious login attempt detected from a new device. Please log in immediately to confirm your account details.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://bit.ly/6xq9jb3
+
+Sincerely,
+Google Security Team",security@google.security-alert.xyz,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Netflix Customer,
+
+Your account will be permanently closed within 24 hours. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://cutt.ly/in9dl5t
+
+Sincerely,
+Netflix Security Team",security@netflix.tk,1,phishing
+Your payment failed - update information immediately,"Dear Bank of America Customer,
+
+Your payment could not be processed. Please log in immediately to confirm your account details.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://bankofamerica.account-verify.net/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica-secure-login.com,1,phishing
+Your monthly statement is ready,"Hi team, sharing notes from today's stand-up. We're on track for the Thursday release. Let me know if I missed anything.
+
+View details: https://www.facebook.com/account",no-reply@facebook.com,1,legit
+Your order has shipped,"Hello Tom, your order #494468 has shipped and is expected to arrive by Friday. You can track it using the link in your account dashboard.
+
+View details: https://www.irs.gov/billing",no-reply@irs.gov,1,legit
+Your flight itinerary,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.bankofamerica.com/dashboard",no-reply@bankofamerica.com,1,legit
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.chase.com/billing",no-reply@chase.com,1,legit
+Your subscription receipt,"Hi Elena, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.dhl.com/billing",no-reply@dhl.com,1,legit
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.apple.com/dashboard",no-reply@apple.com,1,legit
+Team lunch this Friday,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@irs.gov,0,legit
+Reminder: dentist appointment tomorrow,"Hi Sarah, just wanted to confirm our meeting is still on for Friday at 9:00 AM. Let me know if that still works for you.
+
+View details: https://www.dropbox.com/account",no-reply@dropbox.com,1,legit
+Team lunch this Friday,"Hi David, your flight itinerary is confirmed for Thursday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.google.com/support",no-reply@google.com,1,legit
+Newsletter: this month's highlights,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.linkedin.com/support",no-reply@linkedin.com,1,legit
+Meeting notes from today,"Hi Wei, your flight itinerary is confirmed for Thursday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.wellsfargo.com/billing",no-reply@wellsfargo.com,1,legit
+Confirm your identity to avoid service interruption,"Dear Facebook Customer,
+
+Your password has expired and must be reset now. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://secure-facebook.info/account/verify
+
+Sincerely,
+Facebook Security Team",security@secure-facebook.info,1,phishing
+Your monthly statement is ready,"Hello David, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@chase.com,0,legit
+Your subscription receipt,"Hello Sarah, your order #146177 has shipped and is expected to arrive by Tuesday. You can track it using the link in your account dashboard.",no-reply@apple.com,0,legit
+Action Required: Verify your account now,"Dear Google Customer,
+
+Your payment could not be processed. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://59.198.75.253/login/verify
+
+Sincerely,
+Google Security Team",security@google.account-verify.net,1,phishing
+Project update: Q3 roadmap,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@fedex.com,0,legit
+You have won a prize - claim now,"Dear FedEx Customer,
+
+Unusual activity detected on your account. Please enter your login credentials to unlock your account.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://cutt.ly/hylu6k7
+
+Sincerely,
+FedEx Security Team",security@fedex.account-verify.net,1,phishing
+Your flight itinerary,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@irs.gov,0,legit
+Unauthorized transaction detected on your card,"Dear FedEx Customer,
+
+Unusual activity detected on your account. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://secure-fedex.info/account/verify
+
+Sincerely,
+FedEx Security Team",security@secure-fedex.info,1,phishing
+Reminder: dentist appointment tomorrow,"Hi Wei, this is a friendly reminder about your appointment on Tuesday at 2:00 PM. Reply to this email if you need to reschedule.
+
+View details: https://www.linkedin.com/billing",no-reply@linkedin.com,1,legit
+Invoice for your recent purchase,"Hi Aisha, this is a friendly reminder about your appointment on Monday at 9:00 AM. Reply to this email if you need to reschedule.
+
+View details: https://www.fedex.com/orders",no-reply@fedex.com,1,legit
+Confirm your identity to avoid service interruption,"Dear LinkedIn Customer,
+
+Your password has expired and must be reset now. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://55.170.85.85/login/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedin-support.co,1,phishing
+Final Notice: Account closure in 24 hours,"Dear PayPal Customer,
+
+Your account will be permanently closed within 24 hours. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://118.92.40.36/login/verify
+
+Sincerely,
+PayPal Security Team",security@paypal-support.co,1,phishing
+Project update: Q3 roadmap,"Hi team, sharing notes from today's stand-up. We're on track for the Tuesday release. Let me know if I missed anything.",no-reply@netflix.com,0,legit
+Security Alert: Unusual sign-in activity,"Dear IRS Customer,
+
+Your payment could not be processed. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://46.252.175.20/login/verify
+
+Sincerely,
+IRS Security Team",security@irs.account-verify.net,1,phishing
+Unauthorized transaction detected on your card,"Dear Facebook Customer,
+
+Your account has been suspended. Please click the link below to verify your identity.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://86.206.122.133/login/verify
+
+Sincerely,
+Facebook Security Team",security@secure-facebook.info,1,phishing
+Your payment failed - update information immediately,"Dear Apple Customer,
+
+Your password has expired and must be reset now. Please update your payment information to avoid suspension.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://apple-secure-login.com/account/verify
+
+Sincerely,
+Apple Security Team",security@appleverification.com,1,phishing
+Invoice for your recent purchase,"Hi Wei, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.amazon.com/support",no-reply@amazon.com,1,legit
+Confirm your identity to avoid service interruption,"Dear DHL Customer,
+
+Unusual activity detected on your account. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://secure-dhl.info/account/verify
+
+Sincerely,
+DHL Security Team",security@dhl-secure-login.com,1,phishing
+Newsletter: this month's highlights,"Hello David, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@amazon.com,0,legit
+Your subscription receipt,"Hi Sarah, just wanted to confirm our meeting is still on for Tuesday at 2:00 PM. Let me know if that still works for you.",no-reply@bankofamerica.com,0,legit
+Security Alert: Unusual sign-in activity,"Dear Netflix Customer,
+
+Your password has expired and must be reset now. Please update your payment information to avoid suspension.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://73.114.161.33/login/verify
+
+Sincerely,
+Netflix Security Team",security@netflix-secure-login.com,1,phishing
+Your flight itinerary,"Hi Nina, this is a friendly reminder about your appointment on Monday at 2:00 PM. Reply to this email if you need to reschedule.
+
+View details: https://www.facebook.com/account",no-reply@facebook.com,1,legit
+Final Notice: Account closure in 24 hours,"Dear DHL Customer,
+
+Unusual activity detected on your account. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://tinyurl.com/jg8vuaz
+
+Sincerely,
+DHL Security Team",security@dhl-support.co,1,phishing
+Action Required: Verify your account now,"Dear PayPal Customer,
+
+We could not verify your billing information. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://paypalverification.com/account/verify
+
+Sincerely,
+PayPal Security Team",security@secure-paypal.info,1,phishing
+Project update: Q3 roadmap,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@irs.gov,0,legit
+Reminder: dentist appointment tomorrow,"Hello Priya, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@dhl.com,0,legit
+Confirm your identity to avoid service interruption,"Dear Netflix Customer,
+
+Suspicious login attempt detected from a new device. Please confirm your password to restore access.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://netflix.tk/account/verify
+
+Sincerely,
+Netflix Security Team",security@secure-netflix.info,1,phishing
+Newsletter: this month's highlights,"Hi Tom, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.netflix.com/orders",no-reply@netflix.com,1,legit
+You have won a prize - claim now,"Dear Facebook Customer,
+
+We could not verify your billing information. Please click the link below to verify your identity.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://bit.ly/qclpoxk
+
+Sincerely,
+Facebook Security Team",security@facebook.security-alert.xyz,1,phishing
+Your subscription receipt,"Hi Aisha, this is a friendly reminder about your appointment on Wednesday at 10:30 AM. Reply to this email if you need to reschedule.",no-reply@fedex.com,0,legit
+Confirm your identity to avoid service interruption,"Dear Dropbox Customer,
+
+Immediate action required. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://dropbox.security-alert.xyz/account/verify
+
+Sincerely,
+Dropbox Security Team",security@login-dropbox.ru,1,phishing
+Your order has shipped,"Hello Sarah, your order #269172 has shipped and is expected to arrive by Thursday. You can track it using the link in your account dashboard.",no-reply@google.com,0,legit
+Reminder: dentist appointment tomorrow,"Hi Nina, this is a friendly reminder about your appointment on Monday at 4:15 PM. Reply to this email if you need to reschedule.",no-reply@netflix.com,0,legit
+Final Notice: Account closure in 24 hours,"Dear FedEx Customer,
+
+Your payment could not be processed. Please verify your social security number to continue.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://fedexverification.com/account/verify
+
+Sincerely,
+FedEx Security Team",security@fedex-support.co,1,phishing
+Confirm your identity to avoid service interruption,"Dear Microsoft Customer,
+
+Unusual activity detected on your account. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://159.18.231.50/login/verify
+
+Sincerely,
+Microsoft Security Team",security@microsoft.tk,1,phishing
+Project update: Q3 roadmap,"Hi Carlos, just wanted to confirm our meeting is still on for Thursday at 10:30 AM. Let me know if that still works for you.
+
+View details: https://www.apple.com/orders",no-reply@apple.com,1,legit
+Team lunch this Friday,"Hello Sarah, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.
+
+View details: https://www.wellsfargo.com/billing",no-reply@wellsfargo.com,1,legit
+Your monthly statement is ready,"Hi Wei, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@amazon.com,0,legit
+Final Notice: Account closure in 24 hours,"Dear LinkedIn Customer,
+
+Your payment could not be processed. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://130.116.196.141/login/verify
+
+Sincerely,
+LinkedIn Security Team",security@secure-linkedin.info,1,phishing
+Invoice for your recent purchase,"Hi team, sharing notes from today's stand-up. We're on track for the Tuesday release. Let me know if I missed anything.
+
+View details: https://www.fedex.com/support",no-reply@fedex.com,1,legit
+Confirm your identity to avoid service interruption,"Dear Netflix Customer,
+
+Unusual activity detected on your account. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://t.co/lvpymb5
+
+Sincerely,
+Netflix Security Team",security@netflixverification.com,1,phishing
+Your order has shipped,"Hi Elena, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@linkedin.com,0,legit
+Security Alert: Unusual sign-in activity,"Dear PayPal Customer,
+
+We could not verify your billing information. Please confirm your password to restore access.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://cutt.ly/layndn5
+
+Sincerely,
+PayPal Security Team",security@paypal-support.co,1,phishing
+You have won a prize - claim now,"Dear Chase Bank Customer,
+
+Suspicious login attempt detected from a new device. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://chasebank.tk/account/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank-support.co,1,phishing
+Unauthorized transaction detected on your card,"Dear Bank of America Customer,
+
+Unusual activity detected on your account. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://t.co/arr3vrh
+
+Sincerely,
+Bank of America Security Team",security@login-bankofamerica.ru,1,phishing
+Team lunch this Friday,"Hi Priya, just wanted to confirm our meeting is still on for Tuesday at 4:15 PM. Let me know if that still works for you.",no-reply@fedex.com,0,legit
+Final Notice: Account closure in 24 hours,"Dear PayPal Customer,
+
+Unusual activity detected on your account. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://secure-paypal.info/account/verify
+
+Sincerely,
+PayPal Security Team",security@paypal.security-alert.xyz,1,phishing
+Newsletter: this month's highlights,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@facebook.com,0,legit
+Confirm your identity to avoid service interruption,"Dear Dropbox Customer,
+
+Immediate action required. Please log in immediately to confirm your account details.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://secure-dropbox.info/account/verify
+
+Sincerely,
+Dropbox Security Team",security@login-dropbox.ru,1,phishing
+Your monthly statement is ready,"Hello Carlos, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@google.com,0,legit
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.linkedin.com/orders",no-reply@linkedin.com,1,legit
+Your payment failed - update information immediately,"Dear PayPal Customer,
+
+We could not verify your billing information. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://login-paypal.ru/account/verify
+
+Sincerely,
+PayPal Security Team",security@paypal.account-verify.net,1,phishing
+Team lunch this Friday,"Hi Michael, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.bankofamerica.com/billing",no-reply@bankofamerica.com,1,legit
+You have won a prize - claim now,"Dear Chase Bank Customer,
+
+Your password has expired and must be reset now. Please confirm your password to restore access.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://189.166.100.213/login/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebankverification.com,1,phishing
+Your flight itinerary,"Hi Wei, this is a friendly reminder about your appointment on Friday at 9:00 AM. Reply to this email if you need to reschedule.",no-reply@netflix.com,0,legit
+Final Notice: Account closure in 24 hours,"Dear DHL Customer,
+
+We could not verify your billing information. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://dhl.tk/account/verify
+
+Sincerely,
+DHL Security Team",security@secure-dhl.info,1,phishing
+URGENT: Your account has been suspended,"Dear IRS Customer,
+
+Your password has expired and must be reset now. Please update your payment information to avoid suspension.
+
+
+
+Click here to resolve this issue: http://irs-secure-login.com/account/verify
+
+Sincerely,
+IRS Security Team",security@irs.security-alert.xyz,1,phishing
+Project update: Q3 roadmap,"Hi Sarah, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@netflix.com,0,legit
+URGENT: Your account has been suspended,"Dear Chase Bank Customer,
+
+Your account will be permanently closed within 24 hours. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://chasebank.tk/account/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank-secure-login.com,1,phishing
+Your order has shipped,"Hi Wei, just wanted to confirm our meeting is still on for Wednesday at 9:00 AM. Let me know if that still works for you.
+
+View details: https://www.irs.gov/support",no-reply@irs.gov,1,legit
+Security Alert: Unusual sign-in activity,"Dear Facebook Customer,
+
+Unusual activity detected on your account. Please confirm your password to restore access.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://44.234.86.145/login/verify
+
+Sincerely,
+Facebook Security Team",security@secure-facebook.info,1,phishing
+You have won a prize - claim now,"Dear DHL Customer,
+
+Unusual activity detected on your account. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://dhl.security-alert.xyz/account/verify
+
+Sincerely,
+DHL Security Team",security@dhl-secure-login.com,1,phishing
+Your flight itinerary,"Hi team, sharing notes from today's stand-up. We're on track for the Thursday release. Let me know if I missed anything.",no-reply@linkedin.com,0,legit
+Action Required: Verify your account now,"Dear FedEx Customer,
+
+Your account will be permanently closed within 24 hours. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://secure-fedex.info/account/verify
+
+Sincerely,
+FedEx Security Team",security@login-fedex.ru,1,phishing
+URGENT: Your account has been suspended,"Dear Dropbox Customer,
+
+Your payment could not be processed. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://secure-dropbox.info/account/verify
+
+Sincerely,
+Dropbox Security Team",security@dropbox.account-verify.net,1,phishing
+URGENT: Your account has been suspended,"Dear LinkedIn Customer,
+
+Immediate action required. Please log in immediately to confirm your account details.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://linkedin-secure-login.com/account/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedin-secure-login.com,1,phishing
+You have won a prize - claim now,"Dear Facebook Customer,
+
+Your account will be permanently closed within 24 hours. Please confirm your password to restore access.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://facebook-secure-login.com/account/verify
+
+Sincerely,
+Facebook Security Team",security@facebook-secure-login.com,1,phishing
+Team lunch this Friday,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.irs.gov/dashboard",no-reply@irs.gov,1,legit
+Team lunch this Friday,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.netflix.com/orders",no-reply@netflix.com,1,legit
+Confirm your identity to avoid service interruption,"Dear Microsoft Customer,
+
+We could not verify your billing information. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://cutt.ly/c3dd03u
+
+Sincerely,
+Microsoft Security Team",security@login-microsoft.ru,1,phishing
+Meeting notes from today,"Hi Carlos, this is a friendly reminder about your appointment on Tuesday at 4:15 PM. Reply to this email if you need to reschedule.
+
+View details: https://www.facebook.com/orders",no-reply@facebook.com,1,legit
+Confirm your identity to avoid service interruption,"Dear PayPal Customer,
+
+Your account will be permanently closed within 24 hours. Please log in immediately to confirm your account details.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://paypal.security-alert.xyz/account/verify
+
+Sincerely,
+PayPal Security Team",security@paypalverification.com,1,phishing
+Your payment failed - update information immediately,"Dear Amazon Customer,
+
+Your password has expired and must be reset now. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://21.157.223.98/login/verify
+
+Sincerely,
+Amazon Security Team",security@secure-amazon.info,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Apple Customer,
+
+Suspicious login attempt detected from a new device. Please update your payment information to avoid suspension.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://bit.ly/1i3vmzw
+
+Sincerely,
+Apple Security Team",security@apple-support.co,1,phishing
+Final Notice: Account closure in 24 hours,"Dear PayPal Customer,
+
+Your account has been suspended. Please confirm your password to restore access.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://bit.ly/t60ploz
+
+Sincerely,
+PayPal Security Team",security@paypal.security-alert.xyz,1,phishing
+You have won a prize - claim now,"Dear DHL Customer,
+
+We could not verify your billing information. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://dhl.security-alert.xyz/account/verify
+
+Sincerely,
+DHL Security Team",security@dhl.security-alert.xyz,1,phishing
+Team lunch this Friday,"Hi Tom, this is a friendly reminder about your appointment on Tuesday at 9:00 AM. Reply to this email if you need to reschedule.",no-reply@linkedin.com,0,legit
+Newsletter: this month's highlights,"Hello John, your order #252386 has shipped and is expected to arrive by Monday. You can track it using the link in your account dashboard.
+
+View details: https://www.wellsfargo.com/account",no-reply@wellsfargo.com,1,legit
+Reminder: dentist appointment tomorrow,"Hello Tom, your order #288503 has shipped and is expected to arrive by Friday. You can track it using the link in your account dashboard.",no-reply@dropbox.com,0,legit
+Newsletter: this month's highlights,"Hello John, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@google.com,0,legit
+Your order has shipped,"Hi Carlos, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.netflix.com/support",no-reply@netflix.com,1,legit
+URGENT: Your account has been suspended,"Dear FedEx Customer,
+
+Your account will be permanently closed within 24 hours. Please log in immediately to confirm your account details.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://tinyurl.com/vugw6m7
+
+Sincerely,
+FedEx Security Team",security@fedex.account-verify.net,1,phishing
+Meeting notes from today,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.facebook.com/account",no-reply@facebook.com,1,legit
+Confirm your identity to avoid service interruption,"Dear Bank of America Customer,
+
+Your payment could not be processed. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://74.61.70.86/login/verify
+
+Sincerely,
+Bank of America Security Team",security@secure-bankofamerica.info,1,phishing
+URGENT: Your account has been suspended,"Dear LinkedIn Customer,
+
+Your payment could not be processed. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://212.218.21.168/login/verify
+
+Sincerely,
+LinkedIn Security Team",security@login-linkedin.ru,1,phishing
+Newsletter: this month's highlights,"Hi David, just wanted to confirm our meeting is still on for Friday at 4:15 PM. Let me know if that still works for you.
+
+View details: https://www.netflix.com/dashboard",no-reply@netflix.com,1,legit
+Your monthly statement is ready,"Hi Carlos, this is a friendly reminder about your appointment on Monday at 2:00 PM. Reply to this email if you need to reschedule.",no-reply@paypal.com,0,legit
+Meeting notes from today,"Hi Fatima, this is a friendly reminder about your appointment on Tuesday at 10:30 AM. Reply to this email if you need to reschedule.
+
+View details: https://www.paypal.com/support",no-reply@paypal.com,1,legit
+Meeting notes from today,"Hi Michael, just wanted to confirm our meeting is still on for Tuesday at 9:00 AM. Let me know if that still works for you.",no-reply@wellsfargo.com,0,legit
+Newsletter: this month's highlights,"Hi Tom, your flight itinerary is confirmed for Tuesday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@wellsfargo.com,0,legit
+Your order has shipped,"Hi Michael, this is a friendly reminder about your appointment on Friday at 10:30 AM. Reply to this email if you need to reschedule.",no-reply@apple.com,0,legit
+Meeting notes from today,"Hello Aisha, your order #630458 has shipped and is expected to arrive by Friday. You can track it using the link in your account dashboard.
+
+View details: https://www.dhl.com/billing",no-reply@dhl.com,1,legit
+URGENT: Your account has been suspended,"Dear FedEx Customer,
+
+Your payment could not be processed. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://login-fedex.ru/account/verify
+
+Sincerely,
+FedEx Security Team",security@fedex-support.co,1,phishing
+Team lunch this Friday,"Hi John, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@google.com,0,legit
+Your monthly statement is ready,"Hi Sarah, this is a friendly reminder about your appointment on Thursday at 9:00 AM. Reply to this email if you need to reschedule.
+
+View details: https://www.amazon.com/orders",no-reply@amazon.com,1,legit
+Team lunch this Friday,"Hello David, your order #911414 has shipped and is expected to arrive by Thursday. You can track it using the link in your account dashboard.",no-reply@facebook.com,0,legit
+Final Notice: Account closure in 24 hours,"Dear PayPal Customer,
+
+Suspicious login attempt detected from a new device. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://238.83.153.14/login/verify
+
+Sincerely,
+PayPal Security Team",security@paypal.security-alert.xyz,1,phishing
+Your order has shipped,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@dhl.com,0,legit
+Final Notice: Account closure in 24 hours,"Dear Bank of America Customer,
+
+Your account has been suspended. Please confirm your password to restore access.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://bankofamerica-support.co/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamericaverification.com,1,phishing
+Security Alert: Unusual sign-in activity,"Dear LinkedIn Customer,
+
+Your password has expired and must be reset now. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://213.73.87.141/login/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedin.security-alert.xyz,1,phishing
+URGENT: Your account has been suspended,"Dear Netflix Customer,
+
+Your payment could not be processed. Please confirm your password to restore access.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://netflix.account-verify.net/account/verify
+
+Sincerely,
+Netflix Security Team",security@login-netflix.ru,1,phishing
+Your payment failed - update information immediately,"Dear Google Customer,
+
+Your account has been suspended. Please click the link below to verify your identity.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://t.co/k9tr74q
+
+Sincerely,
+Google Security Team",security@google.security-alert.xyz,1,phishing
+Action Required: Verify your account now,"Dear Apple Customer,
+
+Your account has been suspended. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://apple.tk/account/verify
+
+Sincerely,
+Apple Security Team",security@apple.tk,1,phishing
+Newsletter: this month's highlights,"Hi John, your flight itinerary is confirmed for Tuesday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@microsoft.com,0,legit
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.dhl.com/billing",no-reply@dhl.com,1,legit
+Meeting notes from today,"Hi team, sharing notes from today's stand-up. We're on track for the Monday release. Let me know if I missed anything.",no-reply@facebook.com,0,legit
+Reminder: dentist appointment tomorrow,"Hi Nina, this is a friendly reminder about your appointment on Monday at 2:00 PM. Reply to this email if you need to reschedule.",no-reply@irs.gov,0,legit
+Your subscription receipt,"Hello Priya, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@linkedin.com,0,legit
+Newsletter: this month's highlights,"Hi Tom, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@fedex.com,0,legit
+URGENT: Your account has been suspended,"Dear Wells Fargo Customer,
+
+Your account will be permanently closed within 24 hours. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://wellsfargo-secure-login.com/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo.tk,1,phishing
+Project update: Q3 roadmap,"Hi Wei, your flight itinerary is confirmed for Monday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@wellsfargo.com,0,legit
+Your flight itinerary,"Hi Sarah, this is a friendly reminder about your appointment on Monday at 10:30 AM. Reply to this email if you need to reschedule.
+
+View details: https://www.apple.com/orders",no-reply@apple.com,1,legit
+Newsletter: this month's highlights,"Hi Sarah, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.wellsfargo.com/dashboard",no-reply@wellsfargo.com,1,legit
+Meeting notes from today,"Hello Nina, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.
+
+View details: https://www.fedex.com/support",no-reply@fedex.com,1,legit
+Meeting notes from today,"Hi Sarah, this is a friendly reminder about your appointment on Wednesday at 2:00 PM. Reply to this email if you need to reschedule.
+
+View details: https://www.irs.gov/orders",no-reply@irs.gov,1,legit
+Confirm your identity to avoid service interruption,"Dear PayPal Customer,
+
+Your payment could not be processed. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://171.236.85.160/login/verify
+
+Sincerely,
+PayPal Security Team",security@paypalverification.com,1,phishing
+Team lunch this Friday,"Hi Nina, this is a friendly reminder about your appointment on Tuesday at 10:30 AM. Reply to this email if you need to reschedule.",no-reply@dhl.com,0,legit
+Invoice for your recent purchase,"Hi Aisha, just wanted to confirm our meeting is still on for Friday at 4:15 PM. Let me know if that still works for you.",no-reply@wellsfargo.com,0,legit
+Your flight itinerary,"Hi Tom, just wanted to confirm our meeting is still on for Wednesday at 2:00 PM. Let me know if that still works for you.
+
+View details: https://www.microsoft.com/dashboard",no-reply@microsoft.com,1,legit
+Project update: Q3 roadmap,"Hi team, sharing notes from today's stand-up. We're on track for the Wednesday release. Let me know if I missed anything.
+
+View details: https://www.amazon.com/orders",no-reply@amazon.com,1,legit
+Newsletter: this month's highlights,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@microsoft.com,0,legit
+Your order has shipped,"Hi Michael, your flight itinerary is confirmed for Thursday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@google.com,0,legit
+Unauthorized transaction detected on your card,"Dear PayPal Customer,
+
+Suspicious login attempt detected from a new device. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://login-paypal.ru/account/verify
+
+Sincerely,
+PayPal Security Team",security@paypal.security-alert.xyz,1,phishing
+Unauthorized transaction detected on your card,"Dear Microsoft Customer,
+
+Your account has been suspended. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://microsoft-support.co/account/verify
+
+Sincerely,
+Microsoft Security Team",security@microsoft-secure-login.com,1,phishing
+Project update: Q3 roadmap,"Hello Sarah, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@paypal.com,0,legit
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.google.com/account",no-reply@google.com,1,legit
+URGENT: Your account has been suspended,"Dear LinkedIn Customer,
+
+Your account has been suspended. Please verify your social security number to continue.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://linkedinverification.com/account/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedin.security-alert.xyz,1,phishing
+Meeting notes from today,"Hi team, sharing notes from today's stand-up. We're on track for the Friday release. Let me know if I missed anything.",no-reply@dropbox.com,0,legit
+Your flight itinerary,"Hi David, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.paypal.com/support",no-reply@paypal.com,1,legit
+Team lunch this Friday,"Hi Michael, just wanted to confirm our meeting is still on for Wednesday at 10:30 AM. Let me know if that still works for you.",no-reply@facebook.com,0,legit
+Meeting notes from today,"Hi Fatima, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@wellsfargo.com,0,legit
+You have won a prize - claim now,"Dear Facebook Customer,
+
+Unusual activity detected on your account. Please enter your login credentials to unlock your account.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://secure-facebook.info/account/verify
+
+Sincerely,
+Facebook Security Team",security@facebook.security-alert.xyz,1,phishing
+Your order has shipped,"Hi John, your flight itinerary is confirmed for Friday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.facebook.com/orders",no-reply@facebook.com,1,legit
+You have won a prize - claim now,"Dear Amazon Customer,
+
+Your account has been suspended. Please verify your social security number to continue.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://login-amazon.ru/account/verify
+
+Sincerely,
+Amazon Security Team",security@amazon-secure-login.com,1,phishing
+Unauthorized transaction detected on your card,"Dear PayPal Customer,
+
+Unusual activity detected on your account. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://paypal-support.co/account/verify
+
+Sincerely,
+PayPal Security Team",security@paypal.security-alert.xyz,1,phishing
+Security Alert: Unusual sign-in activity,"Dear LinkedIn Customer,
+
+Your account has been suspended. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://linkedin-support.co/account/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedin.tk,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Microsoft Customer,
+
+Suspicious login attempt detected from a new device. Please click the link below to verify your identity.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://37.105.223.168/login/verify
+
+Sincerely,
+Microsoft Security Team",security@microsoft.tk,1,phishing
+URGENT: Your account has been suspended,"Dear Wells Fargo Customer,
+
+Immediate action required. Please enter your login credentials to unlock your account.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://52.12.203.52/login/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargoverification.com,1,phishing
+Project update: Q3 roadmap,"Hi Fatima, your flight itinerary is confirmed for Thursday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.facebook.com/dashboard",no-reply@facebook.com,1,legit
+Your order has shipped,"Hi Priya, just wanted to confirm our meeting is still on for Friday at 9:00 AM. Let me know if that still works for you.
+
+View details: https://www.apple.com/orders",no-reply@apple.com,1,legit
+Security Alert: Unusual sign-in activity,"Dear Bank of America Customer,
+
+Your account will be permanently closed within 24 hours. Please verify your social security number to continue.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://bankofamerica.security-alert.xyz/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica-support.co,1,phishing
+Your subscription receipt,"Hi Aisha, just wanted to confirm our meeting is still on for Thursday at 10:30 AM. Let me know if that still works for you.
+
+View details: https://www.netflix.com/billing",no-reply@netflix.com,1,legit
+You have won a prize - claim now,"Dear Dropbox Customer,
+
+Your password has expired and must be reset now. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://187.1.243.180/login/verify
+
+Sincerely,
+Dropbox Security Team",security@secure-dropbox.info,1,phishing
+You have won a prize - claim now,"Dear Google Customer,
+
+Your account will be permanently closed within 24 hours. Please enter your login credentials to unlock your account.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://182.241.22.80/login/verify
+
+Sincerely,
+Google Security Team",security@secure-google.info,1,phishing
+Team lunch this Friday,"Hi Fatima, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.facebook.com/dashboard",no-reply@facebook.com,1,legit
+Your order has shipped,"Hi Michael, just wanted to confirm our meeting is still on for Wednesday at 4:15 PM. Let me know if that still works for you.
+
+View details: https://www.netflix.com/dashboard",no-reply@netflix.com,1,legit
+Project update: Q3 roadmap,"Hi Elena, this is a friendly reminder about your appointment on Friday at 4:15 PM. Reply to this email if you need to reschedule.",no-reply@facebook.com,0,legit
+Your monthly statement is ready,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@irs.gov,0,legit
+Your payment failed - update information immediately,"Dear Chase Bank Customer,
+
+Unusual activity detected on your account. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://16.177.201.76/login/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank.security-alert.xyz,1,phishing
+Your subscription receipt,"Hello Priya, your order #653829 has shipped and is expected to arrive by Friday. You can track it using the link in your account dashboard.",no-reply@wellsfargo.com,0,legit
+You have won a prize - claim now,"Dear Apple Customer,
+
+Your account has been suspended. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://205.95.112.228/login/verify
+
+Sincerely,
+Apple Security Team",security@login-apple.ru,1,phishing
+Your payment failed - update information immediately,"Dear Bank of America Customer,
+
+Immediate action required. Please click the link below to verify your identity.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://bankofamerica-secure-login.com/account/verify
+
+Sincerely,
+Bank of America Security Team",security@login-bankofamerica.ru,1,phishing
+Invoice for your recent purchase,"Hi David, your flight itinerary is confirmed for Tuesday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@apple.com,0,legit
+Your order has shipped,"Hello Aisha, your order #794093 has shipped and is expected to arrive by Wednesday. You can track it using the link in your account dashboard.
+
+View details: https://www.amazon.com/dashboard",no-reply@amazon.com,1,legit
+Team lunch this Friday,"Hi team, sharing notes from today's stand-up. We're on track for the Tuesday release. Let me know if I missed anything.",no-reply@apple.com,0,legit
+Meeting notes from today,"Hi John, just wanted to confirm our meeting is still on for Monday at 9:00 AM. Let me know if that still works for you.
+
+View details: https://www.dhl.com/account",no-reply@dhl.com,1,legit
+URGENT: Your account has been suspended,"Dear IRS Customer,
+
+Suspicious login attempt detected from a new device. Please confirm your password to restore access.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://tinyurl.com/4t0sekk
+
+Sincerely,
+IRS Security Team",security@login-irs.ru,1,phishing
+Unauthorized transaction detected on your card,"Dear Google Customer,
+
+Your account has been suspended. Please verify your social security number to continue.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://google-support.co/account/verify
+
+Sincerely,
+Google Security Team",security@google.account-verify.net,1,phishing
+Your subscription receipt,"Hello Tom, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@paypal.com,0,legit
+Action Required: Verify your account now,"Dear Microsoft Customer,
+
+Your account has been suspended. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://microsoft.account-verify.net/account/verify
+
+Sincerely,
+Microsoft Security Team",security@secure-microsoft.info,1,phishing
+Project update: Q3 roadmap,"Hi David, just wanted to confirm our meeting is still on for Tuesday at 2:00 PM. Let me know if that still works for you.
+
+View details: https://www.fedex.com/orders",no-reply@fedex.com,1,legit
+You have won a prize - claim now,"Dear Microsoft Customer,
+
+Your payment could not be processed. Please verify your social security number to continue.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://secure-microsoft.info/account/verify
+
+Sincerely,
+Microsoft Security Team",security@microsoftverification.com,1,phishing
+Invoice for your recent purchase,"Hi team, sharing notes from today's stand-up. We're on track for the Wednesday release. Let me know if I missed anything.",no-reply@paypal.com,0,legit
+Meeting notes from today,"Hi Elena, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@apple.com,0,legit
+URGENT: Your account has been suspended,"Dear Microsoft Customer,
+
+Your account has been suspended. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://microsoft.account-verify.net/account/verify
+
+Sincerely,
+Microsoft Security Team",security@login-microsoft.ru,1,phishing
+Action Required: Verify your account now,"Dear Facebook Customer,
+
+Your account has been suspended. Please confirm your password to restore access.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://facebook.account-verify.net/account/verify
+
+Sincerely,
+Facebook Security Team",security@facebook-secure-login.com,1,phishing
+Your order has shipped,"Hi Elena, just wanted to confirm our meeting is still on for Wednesday at 9:00 AM. Let me know if that still works for you.",no-reply@google.com,0,legit
+Team lunch this Friday,"Hi Fatima, your flight itinerary is confirmed for Wednesday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.bankofamerica.com/account",no-reply@bankofamerica.com,1,legit
+Final Notice: Account closure in 24 hours,"Dear Apple Customer,
+
+Your payment could not be processed. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://cutt.ly/uymrlrm
+
+Sincerely,
+Apple Security Team",security@appleverification.com,1,phishing
+Action Required: Verify your account now,"Dear Wells Fargo Customer,
+
+Immediate action required. Please update your payment information to avoid suspension.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://30.4.246.160/login/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo.security-alert.xyz,1,phishing
+Reminder: dentist appointment tomorrow,"Hi David, just wanted to confirm our meeting is still on for Friday at 4:15 PM. Let me know if that still works for you.",no-reply@facebook.com,0,legit
+Your subscription receipt,"Hi Michael, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.amazon.com/orders",no-reply@amazon.com,1,legit
+Invoice for your recent purchase,"Hi Priya, just wanted to confirm our meeting is still on for Monday at 10:30 AM. Let me know if that still works for you.",no-reply@chase.com,0,legit
+Your subscription receipt,"Hi Priya, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.bankofamerica.com/dashboard",no-reply@bankofamerica.com,1,legit
+Unauthorized transaction detected on your card,"Dear Facebook Customer,
+
+Your password has expired and must be reset now. Please verify your social security number to continue.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://secure-facebook.info/account/verify
+
+Sincerely,
+Facebook Security Team",security@secure-facebook.info,1,phishing
+Newsletter: this month's highlights,"Hello Elena, your order #678856 has shipped and is expected to arrive by Thursday. You can track it using the link in your account dashboard.
+
+View details: https://www.irs.gov/dashboard",no-reply@irs.gov,1,legit
+Your order has shipped,"Hello Sarah, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@amazon.com,0,legit
+Your subscription receipt,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@microsoft.com,0,legit
+Reminder: dentist appointment tomorrow,"Hi Aisha, just wanted to confirm our meeting is still on for Thursday at 10:30 AM. Let me know if that still works for you.",no-reply@dhl.com,0,legit
+URGENT: Your account has been suspended,"Dear Google Customer,
+
+We could not verify your billing information. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://59.247.173.215/login/verify
+
+Sincerely,
+Google Security Team",security@google-secure-login.com,1,phishing
+Reminder: dentist appointment tomorrow,"Hi Carlos, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.netflix.com/account",no-reply@netflix.com,1,legit
+Your flight itinerary,"Hi Priya, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.amazon.com/dashboard",no-reply@amazon.com,1,legit
+Your payment failed - update information immediately,"Dear Microsoft Customer,
+
+We could not verify your billing information. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://65.60.31.185/login/verify
+
+Sincerely,
+Microsoft Security Team",security@microsoft.account-verify.net,1,phishing
+Final Notice: Account closure in 24 hours,"Dear Amazon Customer,
+
+We could not verify your billing information. Please log in immediately to confirm your account details.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://amazon-support.co/account/verify
+
+Sincerely,
+Amazon Security Team",security@secure-amazon.info,1,phishing
+Invoice for your recent purchase,"Hi team, sharing notes from today's stand-up. We're on track for the Thursday release. Let me know if I missed anything.",no-reply@dropbox.com,0,legit
+Team lunch this Friday,"Hi Priya, your flight itinerary is confirmed for Friday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@fedex.com,0,legit
+Security Alert: Unusual sign-in activity,"Dear Microsoft Customer,
+
+Suspicious login attempt detected from a new device. Please enter your login credentials to unlock your account.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://tinyurl.com/7pze9vi
+
+Sincerely,
+Microsoft Security Team",security@microsoft-secure-login.com,1,phishing
+Project update: Q3 roadmap,"Hi Aisha, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.microsoft.com/dashboard",no-reply@microsoft.com,1,legit
+Confirm your identity to avoid service interruption,"Dear DHL Customer,
+
+We could not verify your billing information. Please confirm your password to restore access.
+
+
+
+Click here to resolve this issue: http://secure-dhl.info/account/verify
+
+Sincerely,
+DHL Security Team",security@dhl.tk,1,phishing
+URGENT: Your account has been suspended,"Dear Netflix Customer,
+
+Immediate action required. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://t.co/4pyzr6q
+
+Sincerely,
+Netflix Security Team",security@secure-netflix.info,1,phishing
+Confirm your identity to avoid service interruption,"Dear Facebook Customer,
+
+Your password has expired and must be reset now. Please enter your login credentials to unlock your account.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://facebook.security-alert.xyz/account/verify
+
+Sincerely,
+Facebook Security Team",security@login-facebook.ru,1,phishing
+Action Required: Verify your account now,"Dear LinkedIn Customer,
+
+We could not verify your billing information. Please enter your login credentials to unlock your account.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://linkedin-secure-login.com/account/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedin.account-verify.net,1,phishing
+Action Required: Verify your account now,"Dear PayPal Customer,
+
+Unusual activity detected on your account. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://153.101.138.141/login/verify
+
+Sincerely,
+PayPal Security Team",security@paypal-support.co,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Apple Customer,
+
+Immediate action required. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://bit.ly/j9wrsb4
+
+Sincerely,
+Apple Security Team",security@secure-apple.info,1,phishing
+Reminder: dentist appointment tomorrow,"Hi Michael, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@fedex.com,0,legit
+URGENT: Your account has been suspended,"Dear Bank of America Customer,
+
+Suspicious login attempt detected from a new device. Please update your payment information to avoid suspension.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://207.176.78.212/login/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica.security-alert.xyz,1,phishing
+Unauthorized transaction detected on your card,"Dear LinkedIn Customer,
+
+Your payment could not be processed. Please click the link below to verify your identity.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://linkedinverification.com/account/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedin.security-alert.xyz,1,phishing
+Team lunch this Friday,"Hi David, just wanted to confirm our meeting is still on for Wednesday at 10:30 AM. Let me know if that still works for you.
+
+View details: https://www.dhl.com/orders",no-reply@dhl.com,1,legit
+URGENT: Your account has been suspended,"Dear FedEx Customer,
+
+Your account has been suspended. Please log in immediately to confirm your account details.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://166.94.93.99/login/verify
+
+Sincerely,
+FedEx Security Team",security@fedex.tk,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Wells Fargo Customer,
+
+Your account will be permanently closed within 24 hours. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://93.46.78.4/login/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo-secure-login.com,1,phishing
+Newsletter: this month's highlights,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@wellsfargo.com,0,legit
+Security Alert: Unusual sign-in activity,"Dear PayPal Customer,
+
+Suspicious login attempt detected from a new device. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://tinyurl.com/rym81cm
+
+Sincerely,
+PayPal Security Team",security@secure-paypal.info,1,phishing
+You have won a prize - claim now,"Dear FedEx Customer,
+
+Your payment could not be processed. Please click the link below to verify your identity.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://fedex-secure-login.com/account/verify
+
+Sincerely,
+FedEx Security Team",security@fedexverification.com,1,phishing
+Reminder: dentist appointment tomorrow,"Hi Priya, this is a friendly reminder about your appointment on Tuesday at 9:00 AM. Reply to this email if you need to reschedule.",no-reply@google.com,0,legit
+Unauthorized transaction detected on your card,"Dear Wells Fargo Customer,
+
+Unusual activity detected on your account. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://login-wellsfargo.ru/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo-secure-login.com,1,phishing
+Your subscription receipt,"Hi Elena, this is a friendly reminder about your appointment on Wednesday at 10:30 AM. Reply to this email if you need to reschedule.
+
+View details: https://www.apple.com/support",no-reply@apple.com,1,legit
+Team lunch this Friday,"Hi team, sharing notes from today's stand-up. We're on track for the Tuesday release. Let me know if I missed anything.",no-reply@paypal.com,0,legit
+Action Required: Verify your account now,"Dear Facebook Customer,
+
+Your account will be permanently closed within 24 hours. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://cutt.ly/efuu8dd
+
+Sincerely,
+Facebook Security Team",security@facebook.security-alert.xyz,1,phishing
+Security Alert: Unusual sign-in activity,"Dear PayPal Customer,
+
+We could not verify your billing information. Please log in immediately to confirm your account details.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://tinyurl.com/v3i12vj
+
+Sincerely,
+PayPal Security Team",security@paypalverification.com,1,phishing
+You have won a prize - claim now,"Dear Bank of America Customer,
+
+Your account has been suspended. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://bit.ly/g8tacy1
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica-support.co,1,phishing
+Newsletter: this month's highlights,"Hi Nina, your flight itinerary is confirmed for Monday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.facebook.com/support",no-reply@facebook.com,1,legit
+Your flight itinerary,"Hello Aisha, your order #464831 has shipped and is expected to arrive by Monday. You can track it using the link in your account dashboard.",no-reply@irs.gov,0,legit
+You have won a prize - claim now,"Dear Wells Fargo Customer,
+
+Your payment could not be processed. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://wellsfargo-secure-login.com/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo-support.co,1,phishing
+Your payment failed - update information immediately,"Dear Dropbox Customer,
+
+Your account will be permanently closed within 24 hours. Please update your payment information to avoid suspension.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://tinyurl.com/k20in89
+
+Sincerely,
+Dropbox Security Team",security@secure-dropbox.info,1,phishing
+Your flight itinerary,"Hi team, sharing notes from today's stand-up. We're on track for the Friday release. Let me know if I missed anything.
+
+View details: https://www.facebook.com/support",no-reply@facebook.com,1,legit
+Your order has shipped,"Hi Elena, just wanted to confirm our meeting is still on for Friday at 4:15 PM. Let me know if that still works for you.
+
+View details: https://www.fedex.com/billing",no-reply@fedex.com,1,legit
+Reminder: dentist appointment tomorrow,"Hello Elena, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@irs.gov,0,legit
+Team lunch this Friday,"Hi Sarah, your flight itinerary is confirmed for Thursday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.dropbox.com/dashboard",no-reply@dropbox.com,1,legit
+Reminder: dentist appointment tomorrow,"Hi Aisha, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.paypal.com/dashboard",no-reply@paypal.com,1,legit
+Unauthorized transaction detected on your card,"Dear Microsoft Customer,
+
+Your account will be permanently closed within 24 hours. Please click the link below to verify your identity.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://microsoftverification.com/account/verify
+
+Sincerely,
+Microsoft Security Team",security@microsoft.tk,1,phishing
+Meeting notes from today,"Hi team, sharing notes from today's stand-up. We're on track for the Friday release. Let me know if I missed anything.",no-reply@linkedin.com,0,legit
+Action Required: Verify your account now,"Dear Netflix Customer,
+
+Your payment could not be processed. Please confirm your password to restore access.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://255.9.51.118/login/verify
+
+Sincerely,
+Netflix Security Team",security@netflix.tk,1,phishing
+You have won a prize - claim now,"Dear Google Customer,
+
+We could not verify your billing information. Please click the link below to verify your identity.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://secure-google.info/account/verify
+
+Sincerely,
+Google Security Team",security@secure-google.info,1,phishing
+Your monthly statement is ready,"Hi Elena, your flight itinerary is confirmed for Monday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.bankofamerica.com/support",no-reply@bankofamerica.com,1,legit
+Action Required: Verify your account now,"Dear Bank of America Customer,
+
+Immediate action required. Please confirm your password to restore access.
+
+
+
+Click here to resolve this issue: http://secure-bankofamerica.info/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica.security-alert.xyz,1,phishing
+Your flight itinerary,"Hello Nina, your order #581532 has shipped and is expected to arrive by Tuesday. You can track it using the link in your account dashboard.",no-reply@facebook.com,0,legit
+You have won a prize - claim now,"Dear Bank of America Customer,
+
+Unusual activity detected on your account. Please log in immediately to confirm your account details.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://109.21.253.175/login/verify
+
+Sincerely,
+Bank of America Security Team",security@secure-bankofamerica.info,1,phishing
+Final Notice: Account closure in 24 hours,"Dear Bank of America Customer,
+
+Suspicious login attempt detected from a new device. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://cutt.ly/ecruyf3
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica-support.co,1,phishing
+You have won a prize - claim now,"Dear IRS Customer,
+
+Your password has expired and must be reset now. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://167.150.65.67/login/verify
+
+Sincerely,
+IRS Security Team",security@irsverification.com,1,phishing
+Project update: Q3 roadmap,"Hi team, sharing notes from today's stand-up. We're on track for the Thursday release. Let me know if I missed anything.
+
+View details: https://www.irs.gov/dashboard",no-reply@irs.gov,1,legit
+Your monthly statement is ready,"Hi Elena, your flight itinerary is confirmed for Wednesday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.linkedin.com/account",no-reply@linkedin.com,1,legit
+Security Alert: Unusual sign-in activity,"Dear FedEx Customer,
+
+Unusual activity detected on your account. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://fedex-secure-login.com/account/verify
+
+Sincerely,
+FedEx Security Team",security@fedex.security-alert.xyz,1,phishing
+Team lunch this Friday,"Hi Nina, just wanted to confirm our meeting is still on for Friday at 2:00 PM. Let me know if that still works for you.",no-reply@facebook.com,0,legit
+Security Alert: Unusual sign-in activity,"Dear IRS Customer,
+
+Your password has expired and must be reset now. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://179.186.16.252/login/verify
+
+Sincerely,
+IRS Security Team",security@login-irs.ru,1,phishing
+Action Required: Verify your account now,"Dear Facebook Customer,
+
+Your account has been suspended. Please verify your social security number to continue.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://login-facebook.ru/account/verify
+
+Sincerely,
+Facebook Security Team",security@secure-facebook.info,1,phishing
+Your order has shipped,"Hello Tom, your order #708979 has shipped and is expected to arrive by Tuesday. You can track it using the link in your account dashboard.",no-reply@bankofamerica.com,0,legit
+You have won a prize - claim now,"Dear Amazon Customer,
+
+Suspicious login attempt detected from a new device. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://login-amazon.ru/account/verify
+
+Sincerely,
+Amazon Security Team",security@amazon.tk,1,phishing
+You have won a prize - claim now,"Dear IRS Customer,
+
+Immediate action required. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://7.238.80.148/login/verify
+
+Sincerely,
+IRS Security Team",security@irs-support.co,1,phishing
+Reminder: dentist appointment tomorrow,"Hi Michael, this is a friendly reminder about your appointment on Tuesday at 9:00 AM. Reply to this email if you need to reschedule.
+
+View details: https://www.amazon.com/support",no-reply@amazon.com,1,legit
+Reminder: dentist appointment tomorrow,"Hi Carlos, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.chase.com/account",no-reply@chase.com,1,legit
+Action Required: Verify your account now,"Dear Netflix Customer,
+
+Your password has expired and must be reset now. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://netflix.tk/account/verify
+
+Sincerely,
+Netflix Security Team",security@netflix.security-alert.xyz,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Bank of America Customer,
+
+Your payment could not be processed. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://bankofamerica-support.co/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica.tk,1,phishing
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@fedex.com,0,legit
+Project update: Q3 roadmap,"Hi Tom, your flight itinerary is confirmed for Monday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@wellsfargo.com,0,legit
+Final Notice: Account closure in 24 hours,"Dear LinkedIn Customer,
+
+We could not verify your billing information. Please log in immediately to confirm your account details.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://linkedin.security-alert.xyz/account/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedin.security-alert.xyz,1,phishing
+Your payment failed - update information immediately,"Dear IRS Customer,
+
+Your account has been suspended. Please update your payment information to avoid suspension.
+
+
+
+Click here to resolve this issue: http://51.85.59.98/login/verify
+
+Sincerely,
+IRS Security Team",security@irs.security-alert.xyz,1,phishing
+Your order has shipped,"Hi team, sharing notes from today's stand-up. We're on track for the Tuesday release. Let me know if I missed anything.",no-reply@google.com,0,legit
+Newsletter: this month's highlights,"Hello Fatima, your order #789545 has shipped and is expected to arrive by Monday. You can track it using the link in your account dashboard.",no-reply@wellsfargo.com,0,legit
+Action Required: Verify your account now,"Dear IRS Customer,
+
+Immediate action required. Please confirm your password to restore access.
+
+
+
+Click here to resolve this issue: http://206.236.179.120/login/verify
+
+Sincerely,
+IRS Security Team",security@irsverification.com,1,phishing
+Meeting notes from today,"Hello Tom, your order #952117 has shipped and is expected to arrive by Monday. You can track it using the link in your account dashboard.",no-reply@irs.gov,0,legit
+Reminder: dentist appointment tomorrow,"Hi Wei, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@microsoft.com,0,legit
+Unauthorized transaction detected on your card,"Dear IRS Customer,
+
+Your payment could not be processed. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://bit.ly/dpja1wj
+
+Sincerely,
+IRS Security Team",security@irs-secure-login.com,1,phishing
+Final Notice: Account closure in 24 hours,"Dear FedEx Customer,
+
+Your account will be permanently closed within 24 hours. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://fedex.account-verify.net/account/verify
+
+Sincerely,
+FedEx Security Team",security@fedexverification.com,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Microsoft Customer,
+
+Your password has expired and must be reset now. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://microsoft.tk/account/verify
+
+Sincerely,
+Microsoft Security Team",security@microsoft.security-alert.xyz,1,phishing
+Action Required: Verify your account now,"Dear Chase Bank Customer,
+
+Suspicious login attempt detected from a new device. Please log in immediately to confirm your account details.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://chasebank.account-verify.net/account/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank-support.co,1,phishing
+Your order has shipped,"Hi team, sharing notes from today's stand-up. We're on track for the Friday release. Let me know if I missed anything.",no-reply@paypal.com,0,legit
+Your payment failed - update information immediately,"Dear Wells Fargo Customer,
+
+Suspicious login attempt detected from a new device. Please verify your social security number to continue.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://wellsfargo-support.co/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo-support.co,1,phishing
+Final Notice: Account closure in 24 hours,"Dear FedEx Customer,
+
+Unusual activity detected on your account. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://fedex.tk/account/verify
+
+Sincerely,
+FedEx Security Team",security@fedexverification.com,1,phishing
+Unauthorized transaction detected on your card,"Dear Apple Customer,
+
+Suspicious login attempt detected from a new device. Please log in immediately to confirm your account details.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://secure-apple.info/account/verify
+
+Sincerely,
+Apple Security Team",security@apple.tk,1,phishing
+Team lunch this Friday,"Hi Carlos, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@paypal.com,0,legit
+Your flight itinerary,"Hi David, your flight itinerary is confirmed for Monday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@google.com,0,legit
+Action Required: Verify your account now,"Dear IRS Customer,
+
+We could not verify your billing information. Please confirm your password to restore access.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://secure-irs.info/account/verify
+
+Sincerely,
+IRS Security Team",security@irs-secure-login.com,1,phishing
+Invoice for your recent purchase,"Hi Aisha, your flight itinerary is confirmed for Monday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.dhl.com/account",no-reply@dhl.com,1,legit
+Your subscription receipt,"Hi Aisha, this is a friendly reminder about your appointment on Thursday at 4:15 PM. Reply to this email if you need to reschedule.",no-reply@linkedin.com,0,legit
+Your monthly statement is ready,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.dhl.com/support",no-reply@dhl.com,1,legit
+Invoice for your recent purchase,"Hello Fatima, your order #578715 has shipped and is expected to arrive by Thursday. You can track it using the link in your account dashboard.
+
+View details: https://www.dropbox.com/support",no-reply@dropbox.com,1,legit
+URGENT: Your account has been suspended,"Dear Chase Bank Customer,
+
+We could not verify your billing information. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://212.143.229.253/login/verify
+
+Sincerely,
+Chase Bank Security Team",security@secure-chasebank.info,1,phishing
+URGENT: Your account has been suspended,"Dear Dropbox Customer,
+
+Unusual activity detected on your account. Please log in immediately to confirm your account details.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://dropbox.security-alert.xyz/account/verify
+
+Sincerely,
+Dropbox Security Team",security@secure-dropbox.info,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Bank of America Customer,
+
+Immediate action required. Please log in immediately to confirm your account details.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://bankofamerica.account-verify.net/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamericaverification.com,1,phishing
+Final Notice: Account closure in 24 hours,"Dear FedEx Customer,
+
+Immediate action required. Please confirm your password to restore access.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://fedexverification.com/account/verify
+
+Sincerely,
+FedEx Security Team",security@secure-fedex.info,1,phishing
+Project update: Q3 roadmap,"Hi Tom, this is a friendly reminder about your appointment on Thursday at 4:15 PM. Reply to this email if you need to reschedule.",no-reply@paypal.com,0,legit
+Reminder: dentist appointment tomorrow,"Hello Aisha, your order #725726 has shipped and is expected to arrive by Monday. You can track it using the link in your account dashboard.",no-reply@fedex.com,0,legit
+Team lunch this Friday,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.chase.com/billing",no-reply@chase.com,1,legit
+You have won a prize - claim now,"Dear Bank of America Customer,
+
+Unusual activity detected on your account. Please log in immediately to confirm your account details.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://bankofamerica.security-alert.xyz/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica.account-verify.net,1,phishing
+Your order has shipped,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.netflix.com/support",no-reply@netflix.com,1,legit
+Action Required: Verify your account now,"Dear Dropbox Customer,
+
+Your account has been suspended. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://187.87.205.221/login/verify
+
+Sincerely,
+Dropbox Security Team",security@dropbox-support.co,1,phishing
+Reminder: dentist appointment tomorrow,"Hello Priya, your order #644676 has shipped and is expected to arrive by Tuesday. You can track it using the link in your account dashboard.",no-reply@paypal.com,0,legit
+Unauthorized transaction detected on your card,"Dear Dropbox Customer,
+
+Your payment could not be processed. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://199.106.12.82/login/verify
+
+Sincerely,
+Dropbox Security Team",security@login-dropbox.ru,1,phishing
+Invoice for your recent purchase,"Hi Priya, this is a friendly reminder about your appointment on Friday at 2:00 PM. Reply to this email if you need to reschedule.
+
+View details: https://www.amazon.com/support",no-reply@amazon.com,1,legit
+Your subscription receipt,"Hi John, your flight itinerary is confirmed for Tuesday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.dhl.com/dashboard",no-reply@dhl.com,1,legit
+Your order has shipped,"Hi Nina, your flight itinerary is confirmed for Wednesday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@amazon.com,0,legit
+Your subscription receipt,"Hello Priya, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.
+
+View details: https://www.chase.com/billing",no-reply@chase.com,1,legit
+Your flight itinerary,"Hi Wei, this is a friendly reminder about your appointment on Thursday at 2:00 PM. Reply to this email if you need to reschedule.
+
+View details: https://www.facebook.com/support",no-reply@facebook.com,1,legit
+Action Required: Verify your account now,"Dear Wells Fargo Customer,
+
+Unusual activity detected on your account. Please log in immediately to confirm your account details.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://login-wellsfargo.ru/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargoverification.com,1,phishing
+Your flight itinerary,"Hello Michael, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@dhl.com,0,legit
+Project update: Q3 roadmap,"Hi David, this is a friendly reminder about your appointment on Friday at 2:00 PM. Reply to this email if you need to reschedule.
+
+View details: https://www.netflix.com/dashboard",no-reply@netflix.com,1,legit
+You have won a prize - claim now,"Dear Wells Fargo Customer,
+
+Suspicious login attempt detected from a new device. Please confirm your password to restore access.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://wellsfargo-support.co/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@secure-wellsfargo.info,1,phishing
+Your monthly statement is ready,"Hello David, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.
+
+View details: https://www.netflix.com/account",no-reply@netflix.com,1,legit
+URGENT: Your account has been suspended,"Dear DHL Customer,
+
+Your account has been suspended. Please verify your social security number to continue.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://dhl.account-verify.net/account/verify
+
+Sincerely,
+DHL Security Team",security@login-dhl.ru,1,phishing
+Action Required: Verify your account now,"Dear Chase Bank Customer,
+
+Your password has expired and must be reset now. Please log in immediately to confirm your account details.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://chasebankverification.com/account/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank.tk,1,phishing
+Reminder: dentist appointment tomorrow,"Hello Nina, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.
+
+View details: https://www.amazon.com/billing",no-reply@amazon.com,1,legit
+Meeting notes from today,"Hi Fatima, just wanted to confirm our meeting is still on for Thursday at 4:15 PM. Let me know if that still works for you.",no-reply@facebook.com,0,legit
+Project update: Q3 roadmap,"Hi Wei, just wanted to confirm our meeting is still on for Wednesday at 2:00 PM. Let me know if that still works for you.
+
+View details: https://www.google.com/support",no-reply@google.com,1,legit
+Invoice for your recent purchase,"Hello Nina, your order #924265 has shipped and is expected to arrive by Tuesday. You can track it using the link in your account dashboard.
+
+View details: https://www.bankofamerica.com/dashboard",no-reply@bankofamerica.com,1,legit
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.chase.com/support",no-reply@chase.com,1,legit
+Action Required: Verify your account now,"Dear Microsoft Customer,
+
+Your account will be permanently closed within 24 hours. Please update your payment information to avoid suspension.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://microsoftverification.com/account/verify
+
+Sincerely,
+Microsoft Security Team",security@login-microsoft.ru,1,phishing
+Team lunch this Friday,"Hello Wei, your order #696707 has shipped and is expected to arrive by Friday. You can track it using the link in your account dashboard.",no-reply@chase.com,0,legit
+Newsletter: this month's highlights,"Hi Michael, this is a friendly reminder about your appointment on Wednesday at 4:15 PM. Reply to this email if you need to reschedule.",no-reply@dhl.com,0,legit
+You have won a prize - claim now,"Dear Bank of America Customer,
+
+Your account will be permanently closed within 24 hours. Please click the link below to verify your identity.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://111.115.143.143/login/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica-secure-login.com,1,phishing
+URGENT: Your account has been suspended,"Dear Wells Fargo Customer,
+
+We could not verify your billing information. Please click the link below to verify your identity.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://182.130.104.35/login/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo-support.co,1,phishing
+Your payment failed - update information immediately,"Dear IRS Customer,
+
+Your account will be permanently closed within 24 hours. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://64.72.143.77/login/verify
+
+Sincerely,
+IRS Security Team",security@irsverification.com,1,phishing
+You have won a prize - claim now,"Dear FedEx Customer,
+
+Immediate action required. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://fedex.tk/account/verify
+
+Sincerely,
+FedEx Security Team",security@login-fedex.ru,1,phishing
+Newsletter: this month's highlights,"Hello Fatima, your order #744986 has shipped and is expected to arrive by Thursday. You can track it using the link in your account dashboard.
+
+View details: https://www.bankofamerica.com/dashboard",no-reply@bankofamerica.com,1,legit
+Your monthly statement is ready,"Hi Nina, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@facebook.com,0,legit
+URGENT: Your account has been suspended,"Dear Amazon Customer,
+
+Your account has been suspended. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://169.34.231.155/login/verify
+
+Sincerely,
+Amazon Security Team",security@login-amazon.ru,1,phishing
+Invoice for your recent purchase,"Hi Priya, your flight itinerary is confirmed for Friday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.facebook.com/billing",no-reply@facebook.com,1,legit
+Action Required: Verify your account now,"Dear DHL Customer,
+
+Your payment could not be processed. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://login-dhl.ru/account/verify
+
+Sincerely,
+DHL Security Team",security@dhl.account-verify.net,1,phishing
+Newsletter: this month's highlights,"Hi team, sharing notes from today's stand-up. We're on track for the Thursday release. Let me know if I missed anything.
+
+View details: https://www.google.com/dashboard",no-reply@google.com,1,legit
+Action Required: Verify your account now,"Dear LinkedIn Customer,
+
+Unusual activity detected on your account. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://159.76.205.64/login/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedinverification.com,1,phishing
+Newsletter: this month's highlights,"Hi Priya, your flight itinerary is confirmed for Wednesday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@google.com,0,legit
+Action Required: Verify your account now,"Dear Google Customer,
+
+Your account will be permanently closed within 24 hours. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://tinyurl.com/5hhiwfd
+
+Sincerely,
+Google Security Team",security@google-secure-login.com,1,phishing
+Final Notice: Account closure in 24 hours,"Dear Microsoft Customer,
+
+Unusual activity detected on your account. Please update your payment information to avoid suspension.
+
+
+
+Click here to resolve this issue: http://microsoft-secure-login.com/account/verify
+
+Sincerely,
+Microsoft Security Team",security@microsoft-support.co,1,phishing
+Meeting notes from today,"Hi team, sharing notes from today's stand-up. We're on track for the Thursday release. Let me know if I missed anything.",no-reply@facebook.com,0,legit
+Your monthly statement is ready,"Hi team, sharing notes from today's stand-up. We're on track for the Friday release. Let me know if I missed anything.
+
+View details: https://www.paypal.com/dashboard",no-reply@paypal.com,1,legit
+Your payment failed - update information immediately,"Dear Wells Fargo Customer,
+
+We could not verify your billing information. Please confirm your password to restore access.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://wellsfargo.account-verify.net/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo-support.co,1,phishing
+Your payment failed - update information immediately,"Dear Chase Bank Customer,
+
+Your account will be permanently closed within 24 hours. Please verify your social security number to continue.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://158.190.151.62/login/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank-support.co,1,phishing
+Unauthorized transaction detected on your card,"Dear Bank of America Customer,
+
+Immediate action required. Please log in immediately to confirm your account details.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://bankofamerica.account-verify.net/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica.security-alert.xyz,1,phishing
+Unauthorized transaction detected on your card,"Dear FedEx Customer,
+
+Suspicious login attempt detected from a new device. Please log in immediately to confirm your account details.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://t.co/v7zzj64
+
+Sincerely,
+FedEx Security Team",security@fedex-support.co,1,phishing
+Your subscription receipt,"Hi team, sharing notes from today's stand-up. We're on track for the Thursday release. Let me know if I missed anything.
+
+View details: https://www.google.com/orders",no-reply@google.com,1,legit
+Action Required: Verify your account now,"Dear Netflix Customer,
+
+Suspicious login attempt detected from a new device. Please confirm your password to restore access.
+
+
+
+Click here to resolve this issue: http://213.74.20.166/login/verify
+
+Sincerely,
+Netflix Security Team",security@netflix.tk,1,phishing
+Your order has shipped,"Hello Michael, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.
+
+View details: https://www.apple.com/account",no-reply@apple.com,1,legit
+Final Notice: Account closure in 24 hours,"Dear LinkedIn Customer,
+
+We could not verify your billing information. Please confirm your password to restore access.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://12.68.113.120/login/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedinverification.com,1,phishing
+Your monthly statement is ready,"Hello David, your order #471507 has shipped and is expected to arrive by Monday. You can track it using the link in your account dashboard.
+
+View details: https://www.wellsfargo.com/support",no-reply@wellsfargo.com,1,legit
+Action Required: Verify your account now,"Dear FedEx Customer,
+
+Your account has been suspended. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://36.189.27.174/login/verify
+
+Sincerely,
+FedEx Security Team",security@fedex-secure-login.com,1,phishing
+Your payment failed - update information immediately,"Dear Wells Fargo Customer,
+
+We could not verify your billing information. Please click the link below to verify your identity.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://223.174.247.156/login/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargoverification.com,1,phishing
+Action Required: Verify your account now,"Dear Apple Customer,
+
+We could not verify your billing information. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://44.228.97.42/login/verify
+
+Sincerely,
+Apple Security Team",security@apple.security-alert.xyz,1,phishing
+Unauthorized transaction detected on your card,"Dear IRS Customer,
+
+Suspicious login attempt detected from a new device. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://181.73.180.221/login/verify
+
+Sincerely,
+IRS Security Team",security@irs-support.co,1,phishing
+You have won a prize - claim now,"Dear FedEx Customer,
+
+Your password has expired and must be reset now. Please confirm your password to restore access.
+
+
+
+Click here to resolve this issue: http://fedex.account-verify.net/account/verify
+
+Sincerely,
+FedEx Security Team",security@fedex-secure-login.com,1,phishing
+Newsletter: this month's highlights,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.chase.com/orders",no-reply@chase.com,1,legit
+Action Required: Verify your account now,"Dear Netflix Customer,
+
+Suspicious login attempt detected from a new device. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://t.co/1ntmjsr
+
+Sincerely,
+Netflix Security Team",security@netflix.security-alert.xyz,1,phishing
+URGENT: Your account has been suspended,"Dear Google Customer,
+
+Your account will be permanently closed within 24 hours. Please confirm your password to restore access.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://secure-google.info/account/verify
+
+Sincerely,
+Google Security Team",security@google.tk,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Bank of America Customer,
+
+Your account will be permanently closed within 24 hours. Please log in immediately to confirm your account details.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://cutt.ly/slh9bh8
+
+Sincerely,
+Bank of America Security Team",security@bankofamericaverification.com,1,phishing
+Action Required: Verify your account now,"Dear Chase Bank Customer,
+
+Your account has been suspended. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://225.89.80.34/login/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebankverification.com,1,phishing
+You have won a prize - claim now,"Dear Chase Bank Customer,
+
+Your account has been suspended. Please confirm your password to restore access.
+
+
+
+Click here to resolve this issue: http://chasebankverification.com/account/verify
+
+Sincerely,
+Chase Bank Security Team",security@login-chasebank.ru,1,phishing
+URGENT: Your account has been suspended,"Dear Wells Fargo Customer,
+
+Your payment could not be processed. Please update your payment information to avoid suspension.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://bit.ly/4i3qk2i
+
+Sincerely,
+Wells Fargo Security Team",security@login-wellsfargo.ru,1,phishing
+Your monthly statement is ready,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.chase.com/dashboard",no-reply@chase.com,1,legit
+Your order has shipped,"Hi team, sharing notes from today's stand-up. We're on track for the Monday release. Let me know if I missed anything.
+
+View details: https://www.netflix.com/orders",no-reply@netflix.com,1,legit
+URGENT: Your account has been suspended,"Dear Bank of America Customer,
+
+Your account has been suspended. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://login-bankofamerica.ru/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica.tk,1,phishing
+Your monthly statement is ready,"Hi David, your flight itinerary is confirmed for Friday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.fedex.com/dashboard",no-reply@fedex.com,1,legit
+You have won a prize - claim now,"Dear LinkedIn Customer,
+
+We could not verify your billing information. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://bit.ly/5v7c6s5
+
+Sincerely,
+LinkedIn Security Team",security@login-linkedin.ru,1,phishing
+Action Required: Verify your account now,"Dear Amazon Customer,
+
+Your payment could not be processed. Please update your payment information to avoid suspension.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://cutt.ly/4d0gjyv
+
+Sincerely,
+Amazon Security Team",security@amazon-support.co,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Bank of America Customer,
+
+Your password has expired and must be reset now. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://login-bankofamerica.ru/account/verify
+
+Sincerely,
+Bank of America Security Team",security@login-bankofamerica.ru,1,phishing
+Your subscription receipt,"Hi team, sharing notes from today's stand-up. We're on track for the Friday release. Let me know if I missed anything.
+
+View details: https://www.dhl.com/account",no-reply@dhl.com,1,legit
+You have won a prize - claim now,"Dear FedEx Customer,
+
+Your account will be permanently closed within 24 hours. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://cutt.ly/3d43e7b
+
+Sincerely,
+FedEx Security Team",security@fedex.tk,1,phishing
+Invoice for your recent purchase,"Hello Carlos, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.
+
+View details: https://www.wellsfargo.com/account",no-reply@wellsfargo.com,1,legit
+Unauthorized transaction detected on your card,"Dear PayPal Customer,
+
+Your password has expired and must be reset now. Please verify your social security number to continue.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://18.26.153.9/login/verify
+
+Sincerely,
+PayPal Security Team",security@paypal-support.co,1,phishing
+Final Notice: Account closure in 24 hours,"Dear IRS Customer,
+
+Suspicious login attempt detected from a new device. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://t.co/2kuuoyc
+
+Sincerely,
+IRS Security Team",security@irs.account-verify.net,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Chase Bank Customer,
+
+Unusual activity detected on your account. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://chasebank-support.co/account/verify
+
+Sincerely,
+Chase Bank Security Team",security@secure-chasebank.info,1,phishing
+Your flight itinerary,"Hi team, sharing notes from today's stand-up. We're on track for the Friday release. Let me know if I missed anything.",no-reply@netflix.com,0,legit
+Meeting notes from today,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@apple.com,0,legit
+Meeting notes from today,"Hi Michael, just wanted to confirm our meeting is still on for Tuesday at 4:15 PM. Let me know if that still works for you.
+
+View details: https://www.linkedin.com/account",no-reply@linkedin.com,1,legit
+Confirm your identity to avoid service interruption,"Dear Chase Bank Customer,
+
+We could not verify your billing information. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://chasebank.account-verify.net/account/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank-secure-login.com,1,phishing
+Your monthly statement is ready,"Hi Wei, this is a friendly reminder about your appointment on Tuesday at 10:30 AM. Reply to this email if you need to reschedule.
+
+View details: https://www.dhl.com/billing",no-reply@dhl.com,1,legit
+Your order has shipped,"Hello Priya, your order #852204 has shipped and is expected to arrive by Thursday. You can track it using the link in your account dashboard.
+
+View details: https://www.fedex.com/orders",no-reply@fedex.com,1,legit
+Action Required: Verify your account now,"Dear PayPal Customer,
+
+Suspicious login attempt detected from a new device. Please verify your social security number to continue.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://27.206.204.36/login/verify
+
+Sincerely,
+PayPal Security Team",security@paypal-secure-login.com,1,phishing
+Final Notice: Account closure in 24 hours,"Dear FedEx Customer,
+
+Your account has been suspended. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://94.188.34.24/login/verify
+
+Sincerely,
+FedEx Security Team",security@login-fedex.ru,1,phishing
+Your monthly statement is ready,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@dhl.com,0,legit
+Invoice for your recent purchase,"Hi Michael, your flight itinerary is confirmed for Monday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@dropbox.com,0,legit
+Invoice for your recent purchase,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@apple.com,0,legit
+Invoice for your recent purchase,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@fedex.com,0,legit
+URGENT: Your account has been suspended,"Dear PayPal Customer,
+
+Your account will be permanently closed within 24 hours. Please enter your login credentials to unlock your account.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://122.149.44.147/login/verify
+
+Sincerely,
+PayPal Security Team",security@paypal-secure-login.com,1,phishing
+Action Required: Verify your account now,"Dear Bank of America Customer,
+
+Your payment could not be processed. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://bankofamerica.security-alert.xyz/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamericaverification.com,1,phishing
+Security Alert: Unusual sign-in activity,"Dear DHL Customer,
+
+Immediate action required. Please confirm your password to restore access.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://tinyurl.com/cwtg1m8
+
+Sincerely,
+DHL Security Team",security@dhl.account-verify.net,1,phishing
+URGENT: Your account has been suspended,"Dear Google Customer,
+
+Your payment could not be processed. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://214.140.181.78/login/verify
+
+Sincerely,
+Google Security Team",security@google.account-verify.net,1,phishing
+Unauthorized transaction detected on your card,"Dear IRS Customer,
+
+Unusual activity detected on your account. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://52.203.36.61/login/verify
+
+Sincerely,
+IRS Security Team",security@irs.security-alert.xyz,1,phishing
+You have won a prize - claim now,"Dear Wells Fargo Customer,
+
+Your account will be permanently closed within 24 hours. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://wellsfargo.account-verify.net/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@secure-wellsfargo.info,1,phishing
+Newsletter: this month's highlights,"Hi Elena, this is a friendly reminder about your appointment on Friday at 2:00 PM. Reply to this email if you need to reschedule.",no-reply@amazon.com,0,legit
+Team lunch this Friday,"Hello Michael, your order #385577 has shipped and is expected to arrive by Monday. You can track it using the link in your account dashboard.
+
+View details: https://www.google.com/orders",no-reply@google.com,1,legit
+Your flight itinerary,"Hello Michael, your order #296653 has shipped and is expected to arrive by Wednesday. You can track it using the link in your account dashboard.
+
+View details: https://www.bankofamerica.com/support",no-reply@bankofamerica.com,1,legit
+Newsletter: this month's highlights,"Hi Priya, your flight itinerary is confirmed for Thursday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@wellsfargo.com,0,legit
+Meeting notes from today,"Hello Wei, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@microsoft.com,0,legit
+URGENT: Your account has been suspended,"Dear Dropbox Customer,
+
+Your account has been suspended. Please log in immediately to confirm your account details.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://90.10.38.219/login/verify
+
+Sincerely,
+Dropbox Security Team",security@dropbox.security-alert.xyz,1,phishing
+Confirm your identity to avoid service interruption,"Dear Netflix Customer,
+
+We could not verify your billing information. Please confirm your password to restore access.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://tinyurl.com/lyk83tq
+
+Sincerely,
+Netflix Security Team",security@netflix.security-alert.xyz,1,phishing
+Reminder: dentist appointment tomorrow,"Hi Aisha, this is a friendly reminder about your appointment on Monday at 4:15 PM. Reply to this email if you need to reschedule.
+
+View details: https://www.amazon.com/support",no-reply@amazon.com,1,legit
+Reminder: dentist appointment tomorrow,"Hello Fatima, your order #655178 has shipped and is expected to arrive by Friday. You can track it using the link in your account dashboard.
+
+View details: https://www.microsoft.com/billing",no-reply@microsoft.com,1,legit
+Your order has shipped,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@wellsfargo.com,0,legit
+Unauthorized transaction detected on your card,"Dear FedEx Customer,
+
+Suspicious login attempt detected from a new device. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://fedex.security-alert.xyz/account/verify
+
+Sincerely,
+FedEx Security Team",security@fedex.tk,1,phishing
+Invoice for your recent purchase,"Hello John, your order #947438 has shipped and is expected to arrive by Monday. You can track it using the link in your account dashboard.",no-reply@dhl.com,0,legit
+Confirm your identity to avoid service interruption,"Dear Netflix Customer,
+
+Immediate action required. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://t.co/53uy8u1
+
+Sincerely,
+Netflix Security Team",security@netflix.tk,1,phishing
+Action Required: Verify your account now,"Dear IRS Customer,
+
+Your account will be permanently closed within 24 hours. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://irs.tk/account/verify
+
+Sincerely,
+IRS Security Team",security@irs-support.co,1,phishing
+Final Notice: Account closure in 24 hours,"Dear LinkedIn Customer,
+
+Unusual activity detected on your account. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://linkedin-support.co/account/verify
+
+Sincerely,
+LinkedIn Security Team",security@login-linkedin.ru,1,phishing
+Newsletter: this month's highlights,"Hi John, just wanted to confirm our meeting is still on for Monday at 2:00 PM. Let me know if that still works for you.",no-reply@linkedin.com,0,legit
+Your flight itinerary,"Hello Tom, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.
+
+View details: https://www.facebook.com/orders",no-reply@facebook.com,1,legit
+Your order has shipped,"Hi Nina, just wanted to confirm our meeting is still on for Tuesday at 2:00 PM. Let me know if that still works for you.
+
+View details: https://www.facebook.com/orders",no-reply@facebook.com,1,legit
+Confirm your identity to avoid service interruption,"Dear Bank of America Customer,
+
+Your account has been suspended. Please verify your social security number to continue.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://bit.ly/1o4izas
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica.tk,1,phishing
+Reminder: dentist appointment tomorrow,"Hi David, this is a friendly reminder about your appointment on Tuesday at 2:00 PM. Reply to this email if you need to reschedule.",no-reply@irs.gov,0,legit
+Action Required: Verify your account now,"Dear Facebook Customer,
+
+Your account has been suspended. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://247.252.68.10/login/verify
+
+Sincerely,
+Facebook Security Team",security@facebook.security-alert.xyz,1,phishing
+Final Notice: Account closure in 24 hours,"Dear LinkedIn Customer,
+
+Your account will be permanently closed within 24 hours. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://7.53.44.164/login/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedin.tk,1,phishing
+Action Required: Verify your account now,"Dear DHL Customer,
+
+Unusual activity detected on your account. Please confirm your password to restore access.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://t.co/l6314cq
+
+Sincerely,
+DHL Security Team",security@dhl.security-alert.xyz,1,phishing
+Action Required: Verify your account now,"Dear Dropbox Customer,
+
+We could not verify your billing information. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://129.96.61.99/login/verify
+
+Sincerely,
+Dropbox Security Team",security@dropbox-support.co,1,phishing
+Your order has shipped,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.microsoft.com/orders",no-reply@microsoft.com,1,legit
+You have won a prize - claim now,"Dear Wells Fargo Customer,
+
+Your payment could not be processed. Please update your payment information to avoid suspension.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://wellsfargo.account-verify.net/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo.tk,1,phishing
+Your payment failed - update information immediately,"Dear Microsoft Customer,
+
+Your account will be permanently closed within 24 hours. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://99.13.42.219/login/verify
+
+Sincerely,
+Microsoft Security Team",security@microsoft-support.co,1,phishing
+Final Notice: Account closure in 24 hours,"Dear LinkedIn Customer,
+
+Your payment could not be processed. Please confirm your password to restore access.
+
+
+
+Click here to resolve this issue: http://linkedin.security-alert.xyz/account/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedinverification.com,1,phishing
+Confirm your identity to avoid service interruption,"Dear Apple Customer,
+
+Your account has been suspended. Please verify your social security number to continue.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://apple-support.co/account/verify
+
+Sincerely,
+Apple Security Team",security@apple-secure-login.com,1,phishing
+Unauthorized transaction detected on your card,"Dear Google Customer,
+
+Unusual activity detected on your account. Please log in immediately to confirm your account details.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://login-google.ru/account/verify
+
+Sincerely,
+Google Security Team",security@google.security-alert.xyz,1,phishing
+Your flight itinerary,"Hello John, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.
+
+View details: https://www.linkedin.com/billing",no-reply@linkedin.com,1,legit
+Team lunch this Friday,"Hi David, just wanted to confirm our meeting is still on for Tuesday at 4:15 PM. Let me know if that still works for you.
+
+View details: https://www.irs.gov/support",no-reply@irs.gov,1,legit
+Your monthly statement is ready,"Hello Priya, your order #925250 has shipped and is expected to arrive by Wednesday. You can track it using the link in your account dashboard.
+
+View details: https://www.apple.com/account",no-reply@apple.com,1,legit
+Confirm your identity to avoid service interruption,"Dear Facebook Customer,
+
+Immediate action required. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://facebookverification.com/account/verify
+
+Sincerely,
+Facebook Security Team",security@facebookverification.com,1,phishing
+Newsletter: this month's highlights,"Hi John, your flight itinerary is confirmed for Friday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.irs.gov/support",no-reply@irs.gov,1,legit
+Unauthorized transaction detected on your card,"Dear IRS Customer,
+
+Your account has been suspended. Please log in immediately to confirm your account details.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://irs.tk/account/verify
+
+Sincerely,
+IRS Security Team",security@irs.security-alert.xyz,1,phishing
+URGENT: Your account has been suspended,"Dear IRS Customer,
+
+Your password has expired and must be reset now. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://243.180.29.49/login/verify
+
+Sincerely,
+IRS Security Team",security@irs.security-alert.xyz,1,phishing
+URGENT: Your account has been suspended,"Dear Bank of America Customer,
+
+Your payment could not be processed. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://bankofamerica.tk/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamericaverification.com,1,phishing
+Reminder: dentist appointment tomorrow,"Hi Elena, this is a friendly reminder about your appointment on Thursday at 9:00 AM. Reply to this email if you need to reschedule.
+
+View details: https://www.amazon.com/orders",no-reply@amazon.com,1,legit
+Confirm your identity to avoid service interruption,"Dear Chase Bank Customer,
+
+Your account will be permanently closed within 24 hours. Please update your payment information to avoid suspension.
+
+
+
+Click here to resolve this issue: http://53.133.233.203/login/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank.tk,1,phishing
+Action Required: Verify your account now,"Dear Facebook Customer,
+
+Unusual activity detected on your account. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://170.163.159.86/login/verify
+
+Sincerely,
+Facebook Security Team",security@facebookverification.com,1,phishing
+Your monthly statement is ready,"Hello Aisha, your order #934904 has shipped and is expected to arrive by Wednesday. You can track it using the link in your account dashboard.",no-reply@netflix.com,0,legit
+Unauthorized transaction detected on your card,"Dear Amazon Customer,
+
+Your account will be permanently closed within 24 hours. Please click the link below to verify your identity.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://cutt.ly/gabtgdj
+
+Sincerely,
+Amazon Security Team",security@amazon-support.co,1,phishing
+Newsletter: this month's highlights,"Hi team, sharing notes from today's stand-up. We're on track for the Tuesday release. Let me know if I missed anything.",no-reply@facebook.com,0,legit
+Security Alert: Unusual sign-in activity,"Dear Wells Fargo Customer,
+
+We could not verify your billing information. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://t.co/aprpn6q
+
+Sincerely,
+Wells Fargo Security Team",security@secure-wellsfargo.info,1,phishing
+Confirm your identity to avoid service interruption,"Dear Dropbox Customer,
+
+Immediate action required. Please update your payment information to avoid suspension.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://login-dropbox.ru/account/verify
+
+Sincerely,
+Dropbox Security Team",security@secure-dropbox.info,1,phishing
+Action Required: Verify your account now,"Dear Google Customer,
+
+Your password has expired and must be reset now. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://google.security-alert.xyz/account/verify
+
+Sincerely,
+Google Security Team",security@login-google.ru,1,phishing
+URGENT: Your account has been suspended,"Dear Apple Customer,
+
+Your account has been suspended. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://secure-apple.info/account/verify
+
+Sincerely,
+Apple Security Team",security@apple.tk,1,phishing
+Meeting notes from today,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@apple.com,0,legit
+Meeting notes from today,"Hello Tom, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@apple.com,0,legit
+You have won a prize - claim now,"Dear PayPal Customer,
+
+We could not verify your billing information. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://cutt.ly/wzophgf
+
+Sincerely,
+PayPal Security Team",security@login-paypal.ru,1,phishing
+Final Notice: Account closure in 24 hours,"Dear Amazon Customer,
+
+Immediate action required. Please update your payment information to avoid suspension.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://amazon-support.co/account/verify
+
+Sincerely,
+Amazon Security Team",security@amazonverification.com,1,phishing
+Action Required: Verify your account now,"Dear Google Customer,
+
+We could not verify your billing information. Please click the link below to verify your identity.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://login-google.ru/account/verify
+
+Sincerely,
+Google Security Team",security@google-support.co,1,phishing
+Action Required: Verify your account now,"Dear Apple Customer,
+
+We could not verify your billing information. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://bit.ly/eij00ho
+
+Sincerely,
+Apple Security Team",security@apple.tk,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Wells Fargo Customer,
+
+Your account has been suspended. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://6.160.40.62/login/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo.account-verify.net,1,phishing
+Action Required: Verify your account now,"Dear Facebook Customer,
+
+We could not verify your billing information. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://bit.ly/iykid91
+
+Sincerely,
+Facebook Security Team",security@secure-facebook.info,1,phishing
+URGENT: Your account has been suspended,"Dear Apple Customer,
+
+Your account will be permanently closed within 24 hours. Please confirm your password to restore access.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://76.56.248.15/login/verify
+
+Sincerely,
+Apple Security Team",security@apple-secure-login.com,1,phishing
+You have won a prize - claim now,"Dear Microsoft Customer,
+
+We could not verify your billing information. Please log in immediately to confirm your account details.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://microsoft-support.co/account/verify
+
+Sincerely,
+Microsoft Security Team",security@microsoft-support.co,1,phishing
+Reminder: dentist appointment tomorrow,"Hi Priya, this is a friendly reminder about your appointment on Thursday at 2:00 PM. Reply to this email if you need to reschedule.",no-reply@irs.gov,0,legit
+Your monthly statement is ready,"Hi team, sharing notes from today's stand-up. We're on track for the Thursday release. Let me know if I missed anything.
+
+View details: https://www.netflix.com/dashboard",no-reply@netflix.com,1,legit
+Security Alert: Unusual sign-in activity,"Dear FedEx Customer,
+
+Immediate action required. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://fedex-secure-login.com/account/verify
+
+Sincerely,
+FedEx Security Team",security@login-fedex.ru,1,phishing
+Unauthorized transaction detected on your card,"Dear Google Customer,
+
+Unusual activity detected on your account. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://t.co/7y2lofn
+
+Sincerely,
+Google Security Team",security@google-support.co,1,phishing
+Newsletter: this month's highlights,"Hi Wei, your flight itinerary is confirmed for Friday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@bankofamerica.com,0,legit
+You have won a prize - claim now,"Dear DHL Customer,
+
+Your account has been suspended. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://bit.ly/3qvdjnv
+
+Sincerely,
+DHL Security Team",security@dhlverification.com,1,phishing
+Unauthorized transaction detected on your card,"Dear DHL Customer,
+
+We could not verify your billing information. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://dhl-support.co/account/verify
+
+Sincerely,
+DHL Security Team",security@login-dhl.ru,1,phishing
+Your payment failed - update information immediately,"Dear FedEx Customer,
+
+Immediate action required. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://login-fedex.ru/account/verify
+
+Sincerely,
+FedEx Security Team",security@fedex-support.co,1,phishing
+Your flight itinerary,"Hi Elena, your flight itinerary is confirmed for Wednesday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@linkedin.com,0,legit
+Security Alert: Unusual sign-in activity,"Dear Google Customer,
+
+Unusual activity detected on your account. Please confirm your password to restore access.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://cutt.ly/vzhqjy6
+
+Sincerely,
+Google Security Team",security@google.account-verify.net,1,phishing
+Invoice for your recent purchase,"Hi team, sharing notes from today's stand-up. We're on track for the Tuesday release. Let me know if I missed anything.",no-reply@irs.gov,0,legit
+You have won a prize - claim now,"Dear LinkedIn Customer,
+
+Suspicious login attempt detected from a new device. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://191.144.138.68/login/verify
+
+Sincerely,
+LinkedIn Security Team",security@linkedin.security-alert.xyz,1,phishing
+Unauthorized transaction detected on your card,"Dear Wells Fargo Customer,
+
+Your password has expired and must be reset now. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://wellsfargo.account-verify.net/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo-secure-login.com,1,phishing
+Security Alert: Unusual sign-in activity,"Dear Wells Fargo Customer,
+
+Your account has been suspended. Please confirm your password to restore access.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://wellsfargo.security-alert.xyz/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo-support.co,1,phishing
+Unauthorized transaction detected on your card,"Dear Facebook Customer,
+
+Your payment could not be processed. Please log in immediately to confirm your account details.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://73.127.153.226/login/verify
+
+Sincerely,
+Facebook Security Team",security@facebook-secure-login.com,1,phishing
+Team lunch this Friday,"Hi Aisha, this is a friendly reminder about your appointment on Monday at 9:00 AM. Reply to this email if you need to reschedule.",no-reply@dropbox.com,0,legit
+Team lunch this Friday,"Hello John, your order #787836 has shipped and is expected to arrive by Wednesday. You can track it using the link in your account dashboard.
+
+View details: https://www.apple.com/support",no-reply@apple.com,1,legit
+Newsletter: this month's highlights,"Hello Fatima, your order #503951 has shipped and is expected to arrive by Friday. You can track it using the link in your account dashboard.
+
+View details: https://www.netflix.com/support",no-reply@netflix.com,1,legit
+Your payment failed - update information immediately,"Dear IRS Customer,
+
+We could not verify your billing information. Please confirm your password to restore access.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://irsverification.com/account/verify
+
+Sincerely,
+IRS Security Team",security@irsverification.com,1,phishing
+Your payment failed - update information immediately,"Dear Facebook Customer,
+
+Suspicious login attempt detected from a new device. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://tinyurl.com/dxvl5pv
+
+Sincerely,
+Facebook Security Team",security@login-facebook.ru,1,phishing
+Your subscription receipt,"Hi team, sharing notes from today's stand-up. We're on track for the Thursday release. Let me know if I missed anything.
+
+View details: https://www.paypal.com/orders",no-reply@paypal.com,1,legit
+URGENT: Your account has been suspended,"Dear DHL Customer,
+
+Your account will be permanently closed within 24 hours. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://145.222.176.200/login/verify
+
+Sincerely,
+DHL Security Team",security@dhlverification.com,1,phishing
+Your order has shipped,"Hi Priya, this is a friendly reminder about your appointment on Friday at 2:00 PM. Reply to this email if you need to reschedule.",no-reply@dropbox.com,0,legit
+Confirm your identity to avoid service interruption,"Dear Dropbox Customer,
+
+Your password has expired and must be reset now. Please confirm your password to restore access.
+
+
+
+Click here to resolve this issue: http://cutt.ly/nc21o0z
+
+Sincerely,
+Dropbox Security Team",security@dropbox.tk,1,phishing
+Meeting notes from today,"Hi Wei, your flight itinerary is confirmed for Monday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@bankofamerica.com,0,legit
+Your order has shipped,"Hi Tom, just wanted to confirm our meeting is still on for Monday at 4:15 PM. Let me know if that still works for you.
+
+View details: https://www.google.com/orders",no-reply@google.com,1,legit
+Action Required: Verify your account now,"Dear Google Customer,
+
+Your account has been suspended. Please verify your social security number to continue.
+
+
+
+Click here to resolve this issue: http://t.co/hgnzei3
+
+Sincerely,
+Google Security Team",security@google.tk,1,phishing
+Unauthorized transaction detected on your card,"Dear Wells Fargo Customer,
+
+Your password has expired and must be reset now. Please enter your login credentials to unlock your account.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://wellsfargo.security-alert.xyz/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargoverification.com,1,phishing
+Your monthly statement is ready,"Hi Wei, your flight itinerary is confirmed for Thursday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.bankofamerica.com/billing",no-reply@bankofamerica.com,1,legit
+Final Notice: Account closure in 24 hours,"Dear FedEx Customer,
+
+Unusual activity detected on your account. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://fedexverification.com/account/verify
+
+Sincerely,
+FedEx Security Team",security@fedex-support.co,1,phishing
+Unauthorized transaction detected on your card,"Dear Chase Bank Customer,
+
+Your payment could not be processed. Please log in immediately to confirm your account details.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://chasebank-secure-login.com/account/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank.tk,1,phishing
+Reminder: dentist appointment tomorrow,"Hello Priya, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.
+
+View details: https://www.dhl.com/orders",no-reply@dhl.com,1,legit
+Reminder: dentist appointment tomorrow,"Hi Elena, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.facebook.com/billing",no-reply@facebook.com,1,legit
+Team lunch this Friday,"Hi Sarah, your flight itinerary is confirmed for Wednesday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@amazon.com,0,legit
+Meeting notes from today,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@netflix.com,0,legit
+URGENT: Your account has been suspended,"Dear PayPal Customer,
+
+Your account will be permanently closed within 24 hours. Please verify your social security number to continue.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://t.co/4shnf87
+
+Sincerely,
+PayPal Security Team",security@paypal.tk,1,phishing
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.bankofamerica.com/orders",no-reply@bankofamerica.com,1,legit
+Project update: Q3 roadmap,"Hi Tom, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.irs.gov/orders",no-reply@irs.gov,1,legit
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@fedex.com,0,legit
+Unauthorized transaction detected on your card,"Dear PayPal Customer,
+
+Unusual activity detected on your account. Please log in immediately to confirm your account details.
+
+
+
+Click here to resolve this issue: http://login-paypal.ru/account/verify
+
+Sincerely,
+PayPal Security Team",security@paypal.tk,1,phishing
+Your monthly statement is ready,"Hello Carlos, your order #483551 has shipped and is expected to arrive by Thursday. You can track it using the link in your account dashboard.
+
+View details: https://www.bankofamerica.com/orders",no-reply@bankofamerica.com,1,legit
+Newsletter: this month's highlights,"Hi Aisha, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.",no-reply@fedex.com,0,legit
+Final Notice: Account closure in 24 hours,"Dear Dropbox Customer,
+
+Unusual activity detected on your account. Please confirm your password to restore access.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://106.113.12.17/login/verify
+
+Sincerely,
+Dropbox Security Team",security@dropbox-secure-login.com,1,phishing
+Meeting notes from today,"Hello John, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@apple.com,0,legit
+Your subscription receipt,"Hi John, your flight itinerary is confirmed for Wednesday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@linkedin.com,0,legit
+Your payment failed - update information immediately,"Dear Chase Bank Customer,
+
+Immediate action required. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://tinyurl.com/29omuwa
+
+Sincerely,
+Chase Bank Security Team",security@chasebankverification.com,1,phishing
+Action Required: Verify your account now,"Dear Google Customer,
+
+We could not verify your billing information. Please update your payment information to avoid suspension.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://20.242.52.35/login/verify
+
+Sincerely,
+Google Security Team",security@google.account-verify.net,1,phishing
+Your flight itinerary,"Hello John, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.
+
+View details: https://www.apple.com/billing",no-reply@apple.com,1,legit
+Confirm your identity to avoid service interruption,"Dear Wells Fargo Customer,
+
+Your account will be permanently closed within 24 hours. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://wellsfargo-secure-login.com/account/verify
+
+Sincerely,
+Wells Fargo Security Team",security@wellsfargo-secure-login.com,1,phishing
+Project update: Q3 roadmap,"Hello Nina, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@bankofamerica.com,0,legit
+Action Required: Verify your account now,"Dear Netflix Customer,
+
+Your account will be permanently closed within 24 hours. Please click the link below to verify your identity.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://netflix.account-verify.net/account/verify
+
+Sincerely,
+Netflix Security Team",security@netflix-secure-login.com,1,phishing
+Team lunch this Friday,"Hi Fatima, your flight itinerary is confirmed for Thursday. Check-in opens 24 hours before departure. Have a great trip!
+
+View details: https://www.paypal.com/support",no-reply@paypal.com,1,legit
+Action Required: Verify your account now,"Dear DHL Customer,
+
+We could not verify your billing information. Please confirm your password to restore access.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://dhlverification.com/account/verify
+
+Sincerely,
+DHL Security Team",security@dhl-support.co,1,phishing
+Unauthorized transaction detected on your card,"Dear Apple Customer,
+
+Your account will be permanently closed within 24 hours. Please log in immediately to confirm your account details.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://118.145.191.198/login/verify
+
+Sincerely,
+Apple Security Team",security@apple.account-verify.net,1,phishing
+Your order has shipped,"Hello Aisha, your order #584125 has shipped and is expected to arrive by Thursday. You can track it using the link in your account dashboard.
+
+View details: https://www.dhl.com/billing",no-reply@dhl.com,1,legit
+Your order has shipped,"Hi team, sharing notes from today's stand-up. We're on track for the Monday release. Let me know if I missed anything.",no-reply@google.com,0,legit
+Newsletter: this month's highlights,"Hi Sarah, just wanted to confirm our meeting is still on for Monday at 4:15 PM. Let me know if that still works for you.
+
+View details: https://www.irs.gov/orders",no-reply@irs.gov,1,legit
+Project update: Q3 roadmap,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@facebook.com,0,legit
+Action Required: Verify your account now,"Dear Microsoft Customer,
+
+Immediate action required. Please confirm your password to restore access.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://197.60.233.220/login/verify
+
+Sincerely,
+Microsoft Security Team",security@login-microsoft.ru,1,phishing
+Team lunch this Friday,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.",no-reply@paypal.com,0,legit
+URGENT: Your account has been suspended,"Dear PayPal Customer,
+
+Your payment could not be processed. Please verify your social security number to continue.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://cutt.ly/pudrl90
+
+Sincerely,
+PayPal Security Team",security@login-paypal.ru,1,phishing
+URGENT: Your account has been suspended,"Dear Facebook Customer,
+
+Immediate action required. Please enter your login credentials to unlock your account.
+
+
+
+Click here to resolve this issue: http://bit.ly/kyvk7n3
+
+Sincerely,
+Facebook Security Team",security@secure-facebook.info,1,phishing
+Your flight itinerary,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.dhl.com/dashboard",no-reply@dhl.com,1,legit
+Newsletter: this month's highlights,"Hi Fatima, this is a friendly reminder about your appointment on Tuesday at 4:15 PM. Reply to this email if you need to reschedule.
+
+View details: https://www.paypal.com/orders",no-reply@paypal.com,1,legit
+Action Required: Verify your account now,"Dear Amazon Customer,
+
+Unusual activity detected on your account. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://amazon-secure-login.com/account/verify
+
+Sincerely,
+Amazon Security Team",security@amazonverification.com,1,phishing
+Unauthorized transaction detected on your card,"Dear Amazon Customer,
+
+Your account will be permanently closed within 24 hours. Please verify your social security number to continue.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://amazonverification.com/account/verify
+
+Sincerely,
+Amazon Security Team",security@amazon.tk,1,phishing
+Meeting notes from today,"Hi team, sharing notes from today's stand-up. We're on track for the Thursday release. Let me know if I missed anything.
+
+View details: https://www.dhl.com/support",no-reply@dhl.com,1,legit
+Invoice for your recent purchase,"Hi Sarah, just wanted to confirm our meeting is still on for Wednesday at 10:30 AM. Let me know if that still works for you.
+
+View details: https://www.netflix.com/billing",no-reply@netflix.com,1,legit
+Final Notice: Account closure in 24 hours,"Dear IRS Customer,
+
+We could not verify your billing information. Please confirm your password to restore access.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://login-irs.ru/account/verify
+
+Sincerely,
+IRS Security Team",security@irs-support.co,1,phishing
+Your flight itinerary,"Hi Sarah, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.dropbox.com/account",no-reply@dropbox.com,1,legit
+Your payment failed - update information immediately,"Dear Facebook Customer,
+
+Your account will be permanently closed within 24 hours. Please confirm your password to restore access.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://228.14.222.171/login/verify
+
+Sincerely,
+Facebook Security Team",security@facebook-support.co,1,phishing
+Your monthly statement is ready,"Hi Aisha, your flight itinerary is confirmed for Friday. Check-in opens 24 hours before departure. Have a great trip!",no-reply@amazon.com,0,legit
+Invoice for your recent purchase,"Hi Wei, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.bankofamerica.com/billing",no-reply@bankofamerica.com,1,legit
+Your order has shipped,"Hi Nina, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.netflix.com/billing",no-reply@netflix.com,1,legit
+You have won a prize - claim now,"Dear Facebook Customer,
+
+Suspicious login attempt detected from a new device. Please enter your login credentials to unlock your account.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://176.162.3.78/login/verify
+
+Sincerely,
+Facebook Security Team",security@facebookverification.com,1,phishing
+Your order has shipped,"Hi Aisha, attached is the invoice for last month's services. Please let us know if you have any questions about the charges.
+
+View details: https://www.irs.gov/dashboard",no-reply@irs.gov,1,legit
+You have won a prize - claim now,"Dear FedEx Customer,
+
+Your payment could not be processed. Please enter your login credentials to unlock your account.
+
+This is your final warning before we restrict access to your account.
+
+Click here to resolve this issue: http://1.158.91.62/login/verify
+
+Sincerely,
+FedEx Security Team",security@fedex.account-verify.net,1,phishing
+You have won a prize - claim now,"Dear Bank of America Customer,
+
+Your account will be permanently closed within 24 hours. Please enter your login credentials to unlock your account.
+
+For your security, we have temporarily limited what you can do with your account.
+
+Click here to resolve this issue: http://bankofamericaverification.com/account/verify
+
+Sincerely,
+Bank of America Security Team",security@bankofamerica.tk,1,phishing
+Action Required: Verify your account now,"Dear Chase Bank Customer,
+
+We could not verify your billing information. Please click the link below to verify your identity.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://33.190.108.135/login/verify
+
+Sincerely,
+Chase Bank Security Team",security@chasebank.tk,1,phishing
+Final Notice: Account closure in 24 hours,"Dear Netflix Customer,
+
+Suspicious login attempt detected from a new device. Please click the link below to verify your identity.
+
+
+
+Click here to resolve this issue: http://122.243.141.43/login/verify
+
+Sincerely,
+Netflix Security Team",security@netflix-support.co,1,phishing
+Team lunch this Friday,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.bankofamerica.com/support",no-reply@bankofamerica.com,1,legit
+Project update: Q3 roadmap,"Hello Tom, thanks for subscribing! Here's a quick summary of what's new this month, along with a few articles we think you'll enjoy.",no-reply@netflix.com,0,legit
+Your flight itinerary,"Hi Nina, this is a friendly reminder about your appointment on Thursday at 2:00 PM. Reply to this email if you need to reschedule.
+
+View details: https://www.dhl.com/billing",no-reply@dhl.com,1,legit
+Reminder: dentist appointment tomorrow,"Hello, your monthly account statement is now available to view in your online banking portal. No action is needed unless you notice a discrepancy.
+
+View details: https://www.bankofamerica.com/dashboard",no-reply@bankofamerica.com,1,legit
+Unauthorized transaction detected on your card,"Dear IRS Customer,
+
+Unusual activity detected on your account. Please update your payment information to avoid suspension.
+
+Failure to respond within 24 hours will result in permanent suspension.
+
+Click here to resolve this issue: http://bit.ly/e7flqhr
+
+Sincerely,
+IRS Security Team",security@irs.tk,1,phishing
